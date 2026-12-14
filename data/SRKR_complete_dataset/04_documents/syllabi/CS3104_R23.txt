@@ -1,0 +1,27 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+CS3104 Software Engineering R23 syllabus
+Department CSE | Semester 5 | Regulation R23
+
+This practice course develops the ability to apply software engineering to a small engineering problem. Students should explain their assumptions, choose a method, carry out the work and check the result. The course runs in Semester 5 under the synthetic R23 curriculum. The class timetable identifies the assigned faculty member and room for Sections A and B. Questions about a changed room should be answered from the current published timetable. The syllabus describes learning content across the whole teaching period.
+
+Prerequisites
+Basic engineering mathematics, logical reasoning and the previous year's introductory coursework.
+
+Unit 1 — Requirements
+Study stakeholders, use cases, functional requirements, acceptance criteria. Explain how stakeholders connects with acceptance criteria. Work through one example using use cases and state each assumption before calculating or implementing the solution. Compare two valid approaches to functional requirements and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of requirements, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 2 — Design
+Study modularity, cohesion, coupling, interfaces, UML diagrams. Explain how modularity connects with UML diagrams. Work through one example using cohesion and state each assumption before calculating or implementing the solution. Compare two valid approaches to coupling and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of design, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 3 — Development
+Study iteration planning, version control, code review, configuration management. Explain how iteration planning connects with configuration management. Work through one example using version control and state each assumption before calculating or implementing the solution. Compare two valid approaches to code review and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of development, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 4 — Testing
+Study unit tests, integration tests, boundary values, coverage, defect reports. Explain how unit tests connects with defect reports. Work through one example using integration tests and state each assumption before calculating or implementing the solution. Compare two valid approaches to boundary values and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of testing, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 5 — Maintenance
+Study change requests, regression testing, release notes, estimation, project risks. Explain how change requests connects with project risks. Work through one example using regression testing and state each assumption before calculating or implementing the solution. Compare two valid approaches to release notes and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of maintenance, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Learning outcomes and evaluation
+By the end of CS3104, a student should describe the five units, solve a representative problem from each, validate a result and communicate the method. Theory uses Mid 1 and Mid 2 practice assessments worth 30 marks each and a Semester Exam paper worth 70 marks. These are individual test-paper maxima. This synthetic pack does not define a real SRKR weighting formula. The exact dates, reporting times and seating come from the matching published exam and seating files.

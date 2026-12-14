@@ -1,0 +1,23 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+Fee receipts and finance counter
+Department ALL | Semester All | Regulation General
+
+Purpose and audience
+This fictional procedure explains fee receipts and finance counter for the college test environment. It applies to both departments and both sections. Use the current dated circular when it announces a temporary operating window.
+
+Procedure
+1. The finance counter in MB-104 accepts receipt queries from 10:00 AM to 03:00 PM on working days.
+
+2. Provide your roll number, transaction reference, payment date and fee category when asking about an unmatched receipt.
+
+3. A pending bank transfer should be checked against the transaction reference before another payment is attempted.
+
+4. A duplicate-receipt request is processed after the counter verifies the original payment entry.
+
+5. The counter provides a request acknowledgement for corrections. Keep it until the corrected receipt is available.
+
+6. This test dataset contains procedural instructions and no real fee ledger, bank account or payment history.
+
+Follow-up
+When a request remains unresolved, take the acknowledgement number and the original supporting information to the same service desk. Ask the responsible coordinator to confirm the next action and expected date. The student should check any corrected academic information in their own profile or published schedule.

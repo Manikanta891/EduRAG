@@ -1,0 +1,24 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+CS3153 Software Engineering Lab practice and preparation
+Department CSE | Semester 5 | Regulation R23
+
+Use these exercises for guided practice. They accompany the course syllabus and contain no student marks.
+
+Practice task 1 — Problem definition
+Prepare an example that demonstrates stakeholder notes, use cases and acceptance criteria. Write the input conditions and expected output before using acceptance criteria. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of stakeholder notes. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 2 — Modeling
+Prepare an example that demonstrates class diagrams, activity diagrams and API contracts. Write the input conditions and expected output before using API contracts. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of class diagrams. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 3 — Implementation
+Prepare an example that demonstrates versioned changes, code review and build instructions. Write the input conditions and expected output before using build instructions. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of versioned changes. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 4 — Verification
+Prepare an example that demonstrates unit cases, integration cases and defect reproduction. Write the input conditions and expected output before using defect reproduction. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of unit cases. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 5 — Delivery
+Prepare an example that demonstrates release checklist, demonstration and user guide. Write the input conditions and expected output before using maintenance notes. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of release checklist. Submit a concise conclusion identifying the evidence that supports the result.
+
+Submission
+Submit one report containing the task, inputs, results, limitations and your own explanation. Bring unresolved questions to the faculty consultation period listed in the directory.

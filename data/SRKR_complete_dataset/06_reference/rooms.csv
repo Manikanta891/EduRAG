@@ -1,0 +1,21 @@
+﻿Room,Department,Block,Capacity,Type
+GCC-201,CSE,GCC,30,Classroom
+GCC-LAB-01,CSE,GCC,30,Lab
+GCC-301,CSE,GCC,30,Exam hall
+GCC-401,CSE,GCC,30,Replacement classroom
+GCC-501,CSE,GCC,30,Replacement exam hall
+GCC-202,CSE,GCC,30,Classroom
+GCC-LAB-02,CSE,GCC,30,Lab
+GCC-302,CSE,GCC,30,Exam hall
+GCC-402,CSE,GCC,30,Replacement classroom
+GCC-502,CSE,GCC,30,Replacement exam hall
+ECE-201,ECE,ECE,30,Classroom
+ECE-LAB-01,ECE,ECE,30,Lab
+ECE-301,ECE,ECE,30,Exam hall
+ECE-401,ECE,ECE,30,Replacement classroom
+ECE-501,ECE,ECE,30,Replacement exam hall
+ECE-202,ECE,ECE,30,Classroom
+ECE-LAB-02,ECE,ECE,30,Lab
+ECE-302,ECE,ECE,30,Exam hall
+ECE-402,ECE,ECE,30,Replacement classroom
+ECE-502,ECE,ECE,30,Replacement exam hall

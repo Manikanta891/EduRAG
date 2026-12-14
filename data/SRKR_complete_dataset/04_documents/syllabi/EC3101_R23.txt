@@ -1,0 +1,27 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+EC3101 Digital Signal Processing R23 syllabus
+Department ECE | Semester 5 | Regulation R23
+
+This practice course develops the ability to apply digital signal processing to a small engineering problem. Students should explain their assumptions, choose a method, carry out the work and check the result. The course runs in Semester 5 under the synthetic R23 curriculum. The class timetable identifies the assigned faculty member and room for Sections A and B. Questions about a changed room should be answered from the current published timetable. The syllabus describes learning content across the whole teaching period.
+
+Prerequisites
+Basic engineering mathematics, logical reasoning and the previous year's introductory coursework.
+
+Unit 1 — Discrete signals
+Study sampling, sequences, convolution, difference equations. Explain how sampling connects with difference equations. Work through one example using sequences and state each assumption before calculating or implementing the solution. Compare two valid approaches to convolution and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of discrete signals, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 2 — Transforms
+Study Z transform, region of convergence, inverse transforms. Explain how Z transform connects with inverse transforms. Work through one example using region of convergence and state each assumption before calculating or implementing the solution. Compare two valid approaches to inverse transforms and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of transforms, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 3 — Frequency analysis
+Study DFT, FFT, spectrum interpretation, windowing. Explain how DFT connects with windowing. Work through one example using FFT and state each assumption before calculating or implementing the solution. Compare two valid approaches to spectrum interpretation and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of frequency analysis, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 4 — Filter design
+Study FIR, IIR, Butterworth design, stability, frequency response. Explain how FIR connects with frequency response. Work through one example using IIR and state each assumption before calculating or implementing the solution. Compare two valid approaches to Butterworth design and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of filter design, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 5 — Implementation
+Study quantization, finite word effects, realization structures, testing. Explain how quantization connects with testing. Work through one example using finite word effects and state each assumption before calculating or implementing the solution. Compare two valid approaches to realization structures and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of implementation, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Learning outcomes and evaluation
+By the end of EC3101, a student should describe the five units, solve a representative problem from each, validate a result and communicate the method. Theory uses Mid 1 and Mid 2 practice assessments worth 30 marks each and a Semester Exam paper worth 70 marks. These are individual test-paper maxima. This synthetic pack does not define a real SRKR weighting formula. The exact dates, reporting times and seating come from the matching published exam and seating files.

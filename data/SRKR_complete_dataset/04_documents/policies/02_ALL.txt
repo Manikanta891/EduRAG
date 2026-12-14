@@ -1,0 +1,23 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+Examination day procedure
+Department ALL | Semester All | Regulation General
+
+Purpose and audience
+This fictional procedure explains examination day procedure for the college test environment. It applies to both departments and both sections. Use the current dated circular when it announces a temporary operating window.
+
+Procedure
+1. Check the current published exam timetable for the course, date and session. Check your personal seat assignment for the hall and desk.
+
+2. For a 09:30 AM paper, report at 09:10 AM. For the revised 02:00 PM Semester Exam paper, report at 01:40 PM.
+
+3. Bring a student ID, hall ticket and permitted writing materials. Ask the Exam Cell about a missing hall ticket before the exam date.
+
+4. Do not infer a room from a friend's assignment. Sections A and B have separate room and desk allocations in this pack.
+
+5. A corrigendum can change a session or room. Use the latest published structured schedule after its corresponding revision is applied.
+
+6. Report an incorrect roll number or subject listing to the Exam Cell counter, MB-102, from 10:00 AM to 04:00 PM on working days.
+
+Follow-up
+When a request remains unresolved, take the acknowledgement number and the original supporting information to the same service desk. Ask the responsible coordinator to confirm the next action and expected date. The student should check any corrected academic information in their own profile or published schedule.

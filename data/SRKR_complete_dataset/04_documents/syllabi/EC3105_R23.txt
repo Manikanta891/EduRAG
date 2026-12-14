@@ -1,0 +1,27 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+EC3105 Electromagnetic Waves R23 syllabus
+Department ECE | Semester 5 | Regulation R23
+
+This practice course develops the ability to apply electromagnetic waves to a small engineering problem. Students should explain their assumptions, choose a method, carry out the work and check the result. The course runs in Semester 5 under the synthetic R23 curriculum. The class timetable identifies the assigned faculty member and room for Sections A and B. Questions about a changed room should be answered from the current published timetable. The syllabus describes learning content across the whole teaching period.
+
+Prerequisites
+Basic engineering mathematics, logical reasoning and the previous year's introductory coursework.
+
+Unit 1 — Field fundamentals
+Study vector calculus, gradient, divergence, curl. Explain how vector calculus connects with curl. Work through one example using gradient and state each assumption before calculating or implementing the solution. Compare two valid approaches to divergence and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of field fundamentals, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 2 — Maxwell equations
+Study electric fields, magnetic fields, boundary conditions. Explain how electric fields connects with boundary conditions. Work through one example using magnetic fields and state each assumption before calculating or implementing the solution. Compare two valid approaches to boundary conditions and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of maxwell equations, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 3 — Plane waves
+Study propagation, polarization, loss, power flow. Explain how propagation connects with power flow. Work through one example using polarization and state each assumption before calculating or implementing the solution. Compare two valid approaches to loss and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of plane waves, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 4 — Transmission lines
+Study impedance, reflections, standing waves, matching. Explain how impedance connects with matching. Work through one example using reflections and state each assumption before calculating or implementing the solution. Compare two valid approaches to standing waves and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of transmission lines, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 5 — Waveguides
+Study modes, cutoff frequency, propagation, practical limitations. Explain how modes connects with practical limitations. Work through one example using cutoff frequency and state each assumption before calculating or implementing the solution. Compare two valid approaches to propagation and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of waveguides, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Learning outcomes and evaluation
+By the end of EC3105, a student should describe the five units, solve a representative problem from each, validate a result and communicate the method. Theory uses Mid 1 and Mid 2 practice assessments worth 30 marks each and a Semester Exam paper worth 70 marks. These are individual test-paper maxima. This synthetic pack does not define a real SRKR weighting formula. The exact dates, reporting times and seating come from the matching published exam and seating files.

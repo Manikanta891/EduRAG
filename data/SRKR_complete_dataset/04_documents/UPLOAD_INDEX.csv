@@ -1,0 +1,51 @@
+﻿File,Title,Category,Department,Semester,Section,Academic_Regulation
+04_documents/syllabi/CS3101_R23.txt,CS3101 Database Management Systems R23 syllabus,syllabi,CSE,5,,R23
+04_documents/practice/CS3101_practice.txt,CS3101 Database Management Systems practice and preparation,lecture_notes,CSE,5,,R23
+04_documents/syllabi/CS3102_R23.txt,CS3102 Operating Systems R23 syllabus,syllabi,CSE,5,,R23
+04_documents/practice/CS3102_practice.txt,CS3102 Operating Systems practice and preparation,lecture_notes,CSE,5,,R23
+04_documents/syllabi/CS3103_R23.txt,CS3103 Computer Networks R23 syllabus,syllabi,CSE,5,,R23
+04_documents/practice/CS3103_practice.txt,CS3103 Computer Networks practice and preparation,lecture_notes,CSE,5,,R23
+04_documents/syllabi/CS3104_R23.txt,CS3104 Software Engineering R23 syllabus,syllabi,CSE,5,,R23
+04_documents/practice/CS3104_practice.txt,CS3104 Software Engineering practice and preparation,lecture_notes,CSE,5,,R23
+04_documents/syllabi/CS3105_R23.txt,CS3105 Design and Analysis of Algorithms R23 syllabus,syllabi,CSE,5,,R23
+04_documents/practice/CS3105_practice.txt,CS3105 Design and Analysis of Algorithms practice and preparation,lecture_notes,CSE,5,,R23
+04_documents/syllabi/CS3106_R23.txt,CS3106 Automata and Formal Languages R23 syllabus,syllabi,CSE,5,,R23
+04_documents/practice/CS3106_practice.txt,CS3106 Automata and Formal Languages practice and preparation,lecture_notes,CSE,5,,R23
+04_documents/syllabi/CS3151_R23.txt,CS3151 Database Management Systems Lab R23 syllabus,syllabi,CSE,5,,R23
+04_documents/practice/CS3151_practice.txt,CS3151 Database Management Systems Lab practice and preparation,lecture_notes,CSE,5,,R23
+04_documents/syllabi/CS3152_R23.txt,CS3152 Computer Networks Lab R23 syllabus,syllabi,CSE,5,,R23
+04_documents/practice/CS3152_practice.txt,CS3152 Computer Networks Lab practice and preparation,lecture_notes,CSE,5,,R23
+04_documents/syllabi/CS3153_R23.txt,CS3153 Software Engineering Lab R23 syllabus,syllabi,CSE,5,,R23
+04_documents/practice/CS3153_practice.txt,CS3153 Software Engineering Lab practice and preparation,lecture_notes,CSE,5,,R23
+04_documents/syllabi/EC3101_R23.txt,EC3101 Digital Signal Processing R23 syllabus,syllabi,ECE,5,,R23
+04_documents/practice/EC3101_practice.txt,EC3101 Digital Signal Processing practice and preparation,lecture_notes,ECE,5,,R23
+04_documents/syllabi/EC3102_R23.txt,EC3102 Digital Communications R23 syllabus,syllabi,ECE,5,,R23
+04_documents/practice/EC3102_practice.txt,EC3102 Digital Communications practice and preparation,lecture_notes,ECE,5,,R23
+04_documents/syllabi/EC3103_R23.txt,EC3103 Microprocessors and Interfacing R23 syllabus,syllabi,ECE,5,,R23
+04_documents/practice/EC3103_practice.txt,EC3103 Microprocessors and Interfacing practice and preparation,lecture_notes,ECE,5,,R23
+04_documents/syllabi/EC3104_R23.txt,EC3104 Control Systems R23 syllabus,syllabi,ECE,5,,R23
+04_documents/practice/EC3104_practice.txt,EC3104 Control Systems practice and preparation,lecture_notes,ECE,5,,R23
+04_documents/syllabi/EC3105_R23.txt,EC3105 Electromagnetic Waves R23 syllabus,syllabi,ECE,5,,R23
+04_documents/practice/EC3105_practice.txt,EC3105 Electromagnetic Waves practice and preparation,lecture_notes,ECE,5,,R23
+04_documents/syllabi/EC3106_R23.txt,EC3106 Linear Integrated Circuits R23 syllabus,syllabi,ECE,5,,R23
+04_documents/practice/EC3106_practice.txt,EC3106 Linear Integrated Circuits practice and preparation,lecture_notes,ECE,5,,R23
+04_documents/syllabi/EC3151_R23.txt,EC3151 Digital Signal Processing Lab R23 syllabus,syllabi,ECE,5,,R23
+04_documents/practice/EC3151_practice.txt,EC3151 Digital Signal Processing Lab practice and preparation,lecture_notes,ECE,5,,R23
+04_documents/syllabi/EC3152_R23.txt,EC3152 Microprocessors Lab R23 syllabus,syllabi,ECE,5,,R23
+04_documents/practice/EC3152_practice.txt,EC3152 Microprocessors Lab practice and preparation,lecture_notes,ECE,5,,R23
+04_documents/syllabi/EC3153_R23.txt,EC3153 Communication Systems Lab R23 syllabus,syllabi,ECE,5,,R23
+04_documents/practice/EC3153_practice.txt,EC3153 Communication Systems Lab practice and preparation,lecture_notes,ECE,5,,R23
+04_documents/policies/01_ALL.txt,Library borrowing and renewals,policies,ALL,,,
+04_documents/policies/02_ALL.txt,Examination day procedure,policies,ALL,,,
+04_documents/policies/03_ALL.txt,Attendance and leave requests,policies,ALL,,,
+04_documents/policies/04_ALL.txt,Scholarship application support,policies,ALL,,,
+04_documents/policies/05_ALL.txt,Fee receipts and finance counter,policies,ALL,,,
+04_documents/policies/06_ALL.txt,ID card and academic record corrections,policies,ALL,,,
+04_documents/policies/07_ALL.txt,Laboratory safety and equipment checkout,policies,ALL,,,
+04_documents/policies/08_ALL.txt,Library and examination accessibility support,policies,ALL,,,
+04_documents/policies/09_CSE.txt,GCC computing laboratory operations,policies,CSE,,,
+04_documents/policies/10_ECE.txt,ECE laboratory measurement operations,policies,ECE,,,
+04_documents/policies/11_CSE.txt,CSE project and mentoring procedure,policies,CSE,,,
+04_documents/policies/12_ECE.txt,ECE project and mentoring procedure,policies,ECE,,,
+04_documents/directories/CSE_services.txt,CSE student services directory,resource_links,CSE,,,
+04_documents/directories/ECE_services.txt,ECE student services directory,resource_links,ECE,,,

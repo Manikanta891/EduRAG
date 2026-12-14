@@ -1,0 +1,26 @@
+{
+  "as_of_date": "2026-11-24",
+  "departments": [
+    "CSE",
+    "ECE"
+  ],
+  "semester": 5,
+  "sections_per_department": [
+    "A",
+    "B"
+  ],
+  "students_per_section": 30,
+  "students": 120,
+  "faculty": 24,
+  "courses": 18,
+  "class_periods_baseline": 120,
+  "exam_papers_baseline": 48,
+  "seat_assignments_baseline": 2880,
+  "circulars": 60,
+  "syllabi": 18,
+  "practice_documents": 18,
+  "policies": 12,
+  "services_directories": 2,
+  "baseline_schedule_files": 24,
+  "revision_schedule_files": 16
+}

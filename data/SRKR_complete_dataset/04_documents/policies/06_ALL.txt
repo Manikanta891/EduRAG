@@ -1,0 +1,23 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+ID card and academic record corrections
+Department ALL | Semester All | Regulation General
+
+Purpose and audience
+This fictional procedure explains id card and academic record corrections for the college test environment. It applies to both departments and both sections. Use the current dated circular when it announces a temporary operating window.
+
+Procedure
+1. Student services operates from MB-105 between 10:00 AM and 04:00 PM on working days.
+
+2. For a lost ID card, submit the roll number, a signed request and a recent photograph for the replacement review.
+
+3. For a name correction, attach a copy of the supporting admission record and identify every incorrect field.
+
+4. A section or semester discrepancy is referred to the department coordinator before student services changes the record.
+
+5. Collect the acknowledgement number and use it in follow-up enquiries. Present the student ID when collecting a corrected copy.
+
+6. A profile update can affect timetable access and seating matching. Recheck the student's group after an administrator edits the roster.
+
+Follow-up
+When a request remains unresolved, take the acknowledgement number and the original supporting information to the same service desk. Ask the responsible coordinator to confirm the next action and expected date. The student should check any corrected academic information in their own profile or published schedule.

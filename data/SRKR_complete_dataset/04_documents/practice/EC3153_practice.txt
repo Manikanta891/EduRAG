@@ -1,0 +1,24 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+EC3153 Communication Systems Lab practice and preparation
+Department ECE | Semester 5 | Regulation R23
+
+Use these exercises for guided practice. They accompany the course syllabus and contain no student marks.
+
+Practice task 1 — Signal generation
+Prepare an example that demonstrates waveforms, sample rate and measurement setup. Write the input conditions and expected output before using measurement setup. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of waveforms. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 2 — Modulation
+Prepare an example that demonstrates ASK, FSK and PSK generation and observation. Write the input conditions and expected output before using PSK generation and observation. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of ASK. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 3 — Detection
+Prepare an example that demonstrates receiver output, synchronization and decision errors. Write the input conditions and expected output before using decision errors. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of receiver output. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 4 — Noise experiments
+Prepare an example that demonstrates controlled noise, bit errors and performance plots. Write the input conditions and expected output before using performance plots. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of controlled noise. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 5 — Coding
+Prepare an example that demonstrates parity, error injection and correction. Write the input conditions and expected output before using final report. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of parity. Submit a concise conclusion identifying the evidence that supports the result.
+
+Submission
+Submit one report containing the task, inputs, results, limitations and your own explanation. Bring unresolved questions to the faculty consultation period listed in the directory.

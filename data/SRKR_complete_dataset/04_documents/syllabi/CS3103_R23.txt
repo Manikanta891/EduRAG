@@ -1,0 +1,27 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+CS3103 Computer Networks R23 syllabus
+Department CSE | Semester 5 | Regulation R23
+
+This practice course develops the ability to apply computer networks to a small engineering problem. Students should explain their assumptions, choose a method, carry out the work and check the result. The course runs in Semester 5 under the synthetic R23 curriculum. The class timetable identifies the assigned faculty member and room for Sections A and B. Questions about a changed room should be answered from the current published timetable. The syllabus describes learning content across the whole teaching period.
+
+Prerequisites
+Basic engineering mathematics, logical reasoning and the previous year's introductory coursework.
+
+Unit 1 — Network architecture
+Study OSI layers, TCP/IP, encapsulation, switching, network topologies. Explain how OSI layers connects with network topologies. Work through one example using TCP/IP and state each assumption before calculating or implementing the solution. Compare two valid approaches to encapsulation and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of network architecture, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 2 — Link layer
+Study framing, CRC, flow control, Ethernet, MAC addressing. Explain how framing connects with MAC addressing. Work through one example using CRC and state each assumption before calculating or implementing the solution. Compare two valid approaches to flow control and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of link layer, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 3 — Network layer
+Study IPv4, CIDR, subnetting, routing tables, distance vector, link state. Explain how IPv4 connects with link state. Work through one example using CIDR and state each assumption before calculating or implementing the solution. Compare two valid approaches to subnetting and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of network layer, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 4 — Transport
+Study ports, sockets, TCP state, congestion control, UDP. Explain how ports connects with UDP. Work through one example using sockets and state each assumption before calculating or implementing the solution. Compare two valid approaches to TCP state and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of transport, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 5 — Applications
+Study DNS, HTTP, email protocols, packet capture, basic network security. Explain how DNS connects with basic network security. Work through one example using HTTP and state each assumption before calculating or implementing the solution. Compare two valid approaches to email protocols and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of applications, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Learning outcomes and evaluation
+By the end of CS3103, a student should describe the five units, solve a representative problem from each, validate a result and communicate the method. Theory uses Mid 1 and Mid 2 practice assessments worth 30 marks each and a Semester Exam paper worth 70 marks. These are individual test-paper maxima. This synthetic pack does not define a real SRKR weighting formula. The exact dates, reporting times and seating come from the matching published exam and seating files.

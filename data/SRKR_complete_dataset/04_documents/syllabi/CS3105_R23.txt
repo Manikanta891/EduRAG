@@ -1,0 +1,27 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+CS3105 Design and Analysis of Algorithms R23 syllabus
+Department CSE | Semester 5 | Regulation R23
+
+This practice course develops the ability to apply design and analysis of algorithms to a small engineering problem. Students should explain their assumptions, choose a method, carry out the work and check the result. The course runs in Semester 5 under the synthetic R23 curriculum. The class timetable identifies the assigned faculty member and room for Sections A and B. Questions about a changed room should be answered from the current published timetable. The syllabus describes learning content across the whole teaching period.
+
+Prerequisites
+Basic engineering mathematics, logical reasoning and the previous year's introductory coursework.
+
+Unit 1 — Algorithm analysis
+Study asymptotic bounds, recurrences, loop analysis, time and space. Explain how asymptotic bounds connects with time and space. Work through one example using recurrences and state each assumption before calculating or implementing the solution. Compare two valid approaches to loop analysis and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of algorithm analysis, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 2 — Divide and conquer
+Study binary search, merge sort, quicksort, recurrence trees. Explain how binary search connects with recurrence trees. Work through one example using merge sort and state each assumption before calculating or implementing the solution. Compare two valid approaches to quicksort and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of divide and conquer, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 3 — Greedy methods
+Study interval scheduling, spanning trees, shortest paths, exchange arguments. Explain how interval scheduling connects with exchange arguments. Work through one example using spanning trees and state each assumption before calculating or implementing the solution. Compare two valid approaches to shortest paths and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of greedy methods, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 4 — Dynamic programming
+Study memoization, tabulation, knapsack, sequence alignment. Explain how memoization connects with sequence alignment. Work through one example using tabulation and state each assumption before calculating or implementing the solution. Compare two valid approaches to knapsack and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of dynamic programming, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 5 — Hard problems
+Study backtracking, branch and bound, reductions, NP completeness. Explain how backtracking connects with NP completeness. Work through one example using branch and bound and state each assumption before calculating or implementing the solution. Compare two valid approaches to reductions and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of hard problems, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Learning outcomes and evaluation
+By the end of CS3105, a student should describe the five units, solve a representative problem from each, validate a result and communicate the method. Theory uses Mid 1 and Mid 2 practice assessments worth 30 marks each and a Semester Exam paper worth 70 marks. These are individual test-paper maxima. This synthetic pack does not define a real SRKR weighting formula. The exact dates, reporting times and seating come from the matching published exam and seating files.

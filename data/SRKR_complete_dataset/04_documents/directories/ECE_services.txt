@@ -1,0 +1,18 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+ECE student services directory
+Department ECE | Semester All | Regulation General
+
+Student services directory for ECE
+
+Exam Cell: MB-102, 10:00 AM–04:00 PM on working days. Handles hall tickets, course lists and examination questions.
+Student services: MB-105, 10:00 AM–04:00 PM. Handles ID replacements and academic record corrections.
+Library lending: MB-101, 09:00 AM–05:00 PM. Handles three-book, 14-day loans and one eligible renewal.
+Finance counter: MB-104, 10:00 AM–03:00 PM. Bring a transaction reference for receipt questions.
+Scholarship support: MB-103, 02:00 PM–04:00 PM. Bring the application identifier and roll number.
+
+Academic guidance
+Find the professor's stable FAC-SRKR-ECE identifier in the faculty directory. Consultation hours are Friday 03:30 PM–04:30 PM. Use the teaching-assignment reference for the course and section and the current timetable for the room. A mentor can direct a general academic enquiry to the correct course instructor.
+
+Source handling
+SRKR's public portal is https://www.srkrec.ac.in/ and its examination portal is https://www.srkrexams.in/. These are institution links supplied by the user. All desk details above belong to this fictional test dataset. Use the locally uploaded policy and circular as the source for a test answer. This document includes no personal contact numbers.

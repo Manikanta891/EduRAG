@@ -1,0 +1,27 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+EC3104 Control Systems R23 syllabus
+Department ECE | Semester 5 | Regulation R23
+
+This practice course develops the ability to apply control systems to a small engineering problem. Students should explain their assumptions, choose a method, carry out the work and check the result. The course runs in Semester 5 under the synthetic R23 curriculum. The class timetable identifies the assigned faculty member and room for Sections A and B. Questions about a changed room should be answered from the current published timetable. The syllabus describes learning content across the whole teaching period.
+
+Prerequisites
+Basic engineering mathematics, logical reasoning and the previous year's introductory coursework.
+
+Unit 1 — System models
+Study transfer functions, differential equations, block diagrams. Explain how transfer functions connects with block diagrams. Work through one example using differential equations and state each assumption before calculating or implementing the solution. Compare two valid approaches to block diagrams and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of system models, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 2 — Time response
+Study first order response, second order response, steady state errors. Explain how first order response connects with steady state errors. Work through one example using second order response and state each assumption before calculating or implementing the solution. Compare two valid approaches to steady state errors and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of time response, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 3 — Stability
+Study characteristic equations, Routh criterion, root locations. Explain how characteristic equations connects with root locations. Work through one example using Routh criterion and state each assumption before calculating or implementing the solution. Compare two valid approaches to root locations and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of stability, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 4 — Frequency response
+Study Bode plots, Nyquist plots, gain margin, phase margin. Explain how Bode plots connects with phase margin. Work through one example using Nyquist plots and state each assumption before calculating or implementing the solution. Compare two valid approaches to gain margin and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of frequency response, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 5 — Design
+Study compensation, PID control, state variables, design tradeoffs. Explain how compensation connects with design tradeoffs. Work through one example using PID control and state each assumption before calculating or implementing the solution. Compare two valid approaches to state variables and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of design, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Learning outcomes and evaluation
+By the end of EC3104, a student should describe the five units, solve a representative problem from each, validate a result and communicate the method. Theory uses Mid 1 and Mid 2 practice assessments worth 30 marks each and a Semester Exam paper worth 70 marks. These are individual test-paper maxima. This synthetic pack does not define a real SRKR weighting formula. The exact dates, reporting times and seating come from the matching published exam and seating files.

@@ -1,0 +1,23 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+ECE laboratory measurement operations
+Department ECE | Semester All | Regulation General
+
+Purpose and audience
+This fictional procedure explains ece laboratory measurement operations for the college test environment. It applies to ECE Sections A and B. Use the current dated circular when it announces a temporary operating window.
+
+Procedure
+1. ECE Section A uses ECE-LAB-01 and Section B uses ECE-LAB-02 during the assigned periods.
+
+2. Inspect the probes, supply setting and connection diagram with the instructor before measuring a circuit.
+
+3. Label each observation with units, instrument settings and the configuration under test.
+
+4. For DSP simulations, retain the sample rate, input sequence and filter coefficients with the output plots.
+
+5. For microprocessor work, retain the program, memory map and test input used for the demonstration.
+
+6. Return kits and leads to the checkout desk and report damaged parts before the next section arrives.
+
+Follow-up
+When a request remains unresolved, take the acknowledgement number and the original supporting information to the same service desk. Ask the responsible coordinator to confirm the next action and expected date. The student should check any corrected academic information in their own profile or published schedule.

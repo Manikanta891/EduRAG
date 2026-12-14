@@ -1,0 +1,27 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+CS3102 Operating Systems R23 syllabus
+Department CSE | Semester 5 | Regulation R23
+
+This practice course develops the ability to apply operating systems to a small engineering problem. Students should explain their assumptions, choose a method, carry out the work and check the result. The course runs in Semester 5 under the synthetic R23 curriculum. The class timetable identifies the assigned faculty member and room for Sections A and B. Questions about a changed room should be answered from the current published timetable. The syllabus describes learning content across the whole teaching period.
+
+Prerequisites
+Basic engineering mathematics, logical reasoning and the previous year's introductory coursework.
+
+Unit 1 — Processes
+Study process states, system calls, threads, context switches, process control blocks. Explain how process states connects with process control blocks. Work through one example using system calls and state each assumption before calculating or implementing the solution. Compare two valid approaches to threads and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of processes, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 2 — Scheduling
+Study FCFS, shortest job first, round robin, waiting time, turnaround time. Explain how FCFS connects with turnaround time. Work through one example using shortest job first and state each assumption before calculating or implementing the solution. Compare two valid approaches to round robin and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of scheduling, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 3 — Synchronization
+Study critical sections, semaphores, monitors, producer consumer, deadlocks. Explain how critical sections connects with deadlocks. Work through one example using semaphores and state each assumption before calculating or implementing the solution. Compare two valid approaches to monitors and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of synchronization, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 4 — Memory
+Study paging, segmentation, TLBs, demand paging, page replacement. Explain how paging connects with page replacement. Work through one example using segmentation and state each assumption before calculating or implementing the solution. Compare two valid approaches to TLBs and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of memory, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 5 — Storage
+Study file allocation, directories, disk scheduling, access control, recovery. Explain how file allocation connects with recovery. Work through one example using directories and state each assumption before calculating or implementing the solution. Compare two valid approaches to disk scheduling and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of storage, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Learning outcomes and evaluation
+By the end of CS3102, a student should describe the five units, solve a representative problem from each, validate a result and communicate the method. Theory uses Mid 1 and Mid 2 practice assessments worth 30 marks each and a Semester Exam paper worth 70 marks. These are individual test-paper maxima. This synthetic pack does not define a real SRKR weighting formula. The exact dates, reporting times and seating come from the matching published exam and seating files.

@@ -1,0 +1,23 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+GCC computing laboratory operations
+Department CSE | Semester All | Regulation General
+
+Purpose and audience
+This fictional procedure explains gcc computing laboratory operations for the college test environment. It applies to CSE Sections A and B. Use the current dated circular when it announces a temporary operating window.
+
+Procedure
+1. CSE Section A uses GCC-LAB-01 and Section B uses GCC-LAB-02 during the assigned timetable periods.
+
+2. Use the faculty ID from the class timetable to identify the responsible instructor.
+
+3. For database work, create a separate practice schema and test constraints with synthetic records.
+
+4. For network work, use the assigned lab topology and obtain instructor approval before sending traffic outside it.
+
+5. For software engineering work, retain requirements, review notes and repeatable verification steps with the submission.
+
+6. Report a workstation fault with its lab room and bench identifier. Use consultation hours for unfinished academic questions.
+
+Follow-up
+When a request remains unresolved, take the acknowledgement number and the original supporting information to the same service desk. Ask the responsible coordinator to confirm the next action and expected date. The student should check any corrected academic information in their own profile or published schedule.

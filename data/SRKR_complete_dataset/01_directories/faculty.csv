@@ -1,0 +1,25 @@
+﻿Faculty_ID,Faculty_Name,Department,Designation,Cabin_Number,Official_Email,Consultation_Hours,Subjects_Taught
+FAC-SRKR-CSE-01,Prof. Demo CSE 01,CSE,Professor,"GCC Block, Cabin 211",demo2026.cse.faculty01@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,CS3101 - Database Management Systems
+FAC-SRKR-CSE-02,Prof. Demo CSE 02,CSE,Professor,"GCC Block, Cabin 212",demo2026.cse.faculty02@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,CS3102 - Operating Systems
+FAC-SRKR-CSE-03,Prof. Demo CSE 03,CSE,Associate Professor,"GCC Block, Cabin 213",demo2026.cse.faculty03@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,CS3103 - Computer Networks
+FAC-SRKR-CSE-04,Prof. Demo CSE 04,CSE,Associate Professor,"GCC Block, Cabin 214",demo2026.cse.faculty04@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,CS3104 - Software Engineering
+FAC-SRKR-CSE-05,Prof. Demo CSE 05,CSE,Associate Professor,"GCC Block, Cabin 215",demo2026.cse.faculty05@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,CS3105 - Design and Analysis of Algorithms
+FAC-SRKR-CSE-06,Prof. Demo CSE 06,CSE,Assistant Professor,"GCC Block, Cabin 216",demo2026.cse.faculty06@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,CS3106 - Automata and Formal Languages
+FAC-SRKR-CSE-07,Prof. Demo CSE 07,CSE,Assistant Professor,"GCC Block, Cabin 217",demo2026.cse.faculty07@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,CS3151 - Database Management Systems Lab
+FAC-SRKR-CSE-08,Prof. Demo CSE 08,CSE,Assistant Professor,"GCC Block, Cabin 218",demo2026.cse.faculty08@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,CS3152 - Computer Networks Lab
+FAC-SRKR-CSE-09,Prof. Demo CSE 09,CSE,Assistant Professor,"GCC Block, Cabin 219",demo2026.cse.faculty09@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,CS3153 - Software Engineering Lab
+FAC-SRKR-CSE-10,Prof. Demo CSE 10,CSE,Assistant Professor,"GCC Block, Cabin 220",demo2026.cse.faculty10@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,CS3151 - Database Management Systems Lab
+FAC-SRKR-CSE-11,Prof. Demo CSE 11,CSE,Assistant Professor,"GCC Block, Cabin 221",demo2026.cse.faculty11@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,CS3152 - Computer Networks Lab
+FAC-SRKR-CSE-12,Prof. Demo CSE 12,CSE,Assistant Professor,"GCC Block, Cabin 222",demo2026.cse.faculty12@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,CS3153 - Software Engineering Lab
+FAC-SRKR-ECE-01,Prof. Demo ECE 01,ECE,Professor,"ECE Block, Cabin 211",demo2026.ece.faculty01@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,EC3101 - Digital Signal Processing
+FAC-SRKR-ECE-02,Prof. Demo ECE 02,ECE,Professor,"ECE Block, Cabin 212",demo2026.ece.faculty02@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,EC3102 - Digital Communications
+FAC-SRKR-ECE-03,Prof. Demo ECE 03,ECE,Associate Professor,"ECE Block, Cabin 213",demo2026.ece.faculty03@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,EC3103 - Microprocessors and Interfacing
+FAC-SRKR-ECE-04,Prof. Demo ECE 04,ECE,Associate Professor,"ECE Block, Cabin 214",demo2026.ece.faculty04@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,EC3104 - Control Systems
+FAC-SRKR-ECE-05,Prof. Demo ECE 05,ECE,Associate Professor,"ECE Block, Cabin 215",demo2026.ece.faculty05@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,EC3105 - Electromagnetic Waves
+FAC-SRKR-ECE-06,Prof. Demo ECE 06,ECE,Assistant Professor,"ECE Block, Cabin 216",demo2026.ece.faculty06@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,EC3106 - Linear Integrated Circuits
+FAC-SRKR-ECE-07,Prof. Demo ECE 07,ECE,Assistant Professor,"ECE Block, Cabin 217",demo2026.ece.faculty07@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,EC3151 - Digital Signal Processing Lab
+FAC-SRKR-ECE-08,Prof. Demo ECE 08,ECE,Assistant Professor,"ECE Block, Cabin 218",demo2026.ece.faculty08@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,EC3152 - Microprocessors Lab
+FAC-SRKR-ECE-09,Prof. Demo ECE 09,ECE,Assistant Professor,"ECE Block, Cabin 219",demo2026.ece.faculty09@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,EC3153 - Communication Systems Lab
+FAC-SRKR-ECE-10,Prof. Demo ECE 10,ECE,Assistant Professor,"ECE Block, Cabin 220",demo2026.ece.faculty10@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,EC3151 - Digital Signal Processing Lab
+FAC-SRKR-ECE-11,Prof. Demo ECE 11,ECE,Assistant Professor,"ECE Block, Cabin 221",demo2026.ece.faculty11@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,EC3152 - Microprocessors Lab
+FAC-SRKR-ECE-12,Prof. Demo ECE 12,ECE,Assistant Professor,"ECE Block, Cabin 222",demo2026.ece.faculty12@srkrec.edu.in,Friday 03:30 PM - 04:30 PM,EC3153 - Communication Systems Lab

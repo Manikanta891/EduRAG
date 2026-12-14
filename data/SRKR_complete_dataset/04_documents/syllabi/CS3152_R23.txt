@@ -1,0 +1,27 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+CS3152 Computer Networks Lab R23 syllabus
+Department CSE | Semester 5 | Regulation R23
+
+This practice course develops the ability to apply computer networks lab to a small engineering problem. Students should explain their assumptions, choose a method, carry out the work and check the result. The course runs in Semester 5 under the synthetic R23 curriculum. The class timetable identifies the assigned faculty member and room for Sections A and B. Questions about a changed room should be answered from the current published timetable. The syllabus describes learning content across the whole teaching period.
+
+Prerequisites
+Basic engineering mathematics, logical reasoning and the previous year's introductory coursework.
+
+Unit 1 — Network setup
+Study address configuration, connectivity checks, route inspection. Explain how address configuration connects with route inspection. Work through one example using connectivity checks and state each assumption before calculating or implementing the solution. Compare two valid approaches to route inspection and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of network setup, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 2 — Packet inspection
+Study Ethernet frames, ARP, DNS, HTTP, capture filters. Explain how Ethernet frames connects with capture filters. Work through one example using ARP and state each assumption before calculating or implementing the solution. Compare two valid approaches to DNS and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of packet inspection, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 3 — Socket programming
+Study TCP echo service, UDP messages, timeouts, packet loss. Explain how TCP echo service connects with packet loss. Work through one example using UDP messages and state each assumption before calculating or implementing the solution. Compare two valid approaches to timeouts and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of socket programming, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 4 — Routing simulation
+Study network topology, forwarding tables, route failures. Explain how network topology connects with route failures. Work through one example using forwarding tables and state each assumption before calculating or implementing the solution. Compare two valid approaches to route failures and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of routing simulation, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 5 — Performance
+Study latency, throughput, retransmissions, controlled experiments. Explain how latency connects with controlled experiments. Work through one example using throughput and state each assumption before calculating or implementing the solution. Compare two valid approaches to retransmissions and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of performance, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Learning outcomes and evaluation
+By the end of CS3152, a student should describe the five units, solve a representative problem from each, validate a result and communicate the method. This lab uses a Lab Internal assessment worth 30 marks and a Lab External assessment worth 70 marks. Prepare the record, working implementation or circuit, observed output and a short oral explanation. The exact dates, reporting times and seating come from the matching published exam and seating files.

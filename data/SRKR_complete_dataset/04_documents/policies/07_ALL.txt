@@ -1,0 +1,23 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+Laboratory safety and equipment checkout
+Department ALL | Semester All | Regulation General
+
+Purpose and audience
+This fictional procedure explains laboratory safety and equipment checkout for the college test environment. It applies to both departments and both sections. Use the current dated circular when it announces a temporary operating window.
+
+Procedure
+1. Attend the assigned laboratory section and sign the equipment checkout register before using a kit.
+
+2. Check the circuit or workstation with the instructor before enabling power or starting a privileged configuration change.
+
+3. Use the equipment and room assigned to the course. Ask the instructor before moving an instrument between benches.
+
+4. Record a faulty lead, device or workstation immediately with the instrument or workstation identifier.
+
+5. Save experimental observations and sign the return register before leaving. Restore the bench to its documented starting state.
+
+6. A practical assessment uses the Lab Internal or Lab External timetable. Theory Mid 1 and Mid 2 are separate exam events.
+
+Follow-up
+When a request remains unresolved, take the acknowledgement number and the original supporting information to the same service desk. Ask the responsible coordinator to confirm the next action and expected date. The student should check any corrected academic information in their own profile or published schedule.

@@ -1,0 +1,24 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+CS3106 Automata and Formal Languages practice and preparation
+Department CSE | Semester 5 | Regulation R23
+
+Use these exercises for guided practice. They accompany the course syllabus and contain no student marks.
+
+Practice task 1 — Finite automata
+Prepare an example that demonstrates DFA, NFA and epsilon closure. Write the input conditions and expected output before using transition diagrams. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of DFA. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 2 — Regular languages
+Prepare an example that demonstrates regular expressions, equivalence and minimization. Write the input conditions and expected output before using pumping lemma. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of regular expressions. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 3 — Context free grammars
+Prepare an example that demonstrates derivations, parse trees and ambiguity. Write the input conditions and expected output before using normal forms. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of derivations. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 4 — Pushdown automata
+Prepare an example that demonstrates stacks, acceptance and grammar conversion. Write the input conditions and expected output before using language recognition. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of stacks. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 5 — Computability
+Prepare an example that demonstrates Turing machines, decidability and recognizers. Write the input conditions and expected output before using reductions. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of Turing machines. Submit a concise conclusion identifying the evidence that supports the result.
+
+Submission
+Submit one report containing the task, inputs, results, limitations and your own explanation. Bring unresolved questions to the faculty consultation period listed in the directory.

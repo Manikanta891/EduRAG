@@ -1,0 +1,27 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+EC3151 Digital Signal Processing Lab R23 syllabus
+Department ECE | Semester 5 | Regulation R23
+
+This practice course develops the ability to apply digital signal processing lab to a small engineering problem. Students should explain their assumptions, choose a method, carry out the work and check the result. The course runs in Semester 5 under the synthetic R23 curriculum. The class timetable identifies the assigned faculty member and room for Sections A and B. Questions about a changed room should be answered from the current published timetable. The syllabus describes learning content across the whole teaching period.
+
+Prerequisites
+Basic engineering mathematics, logical reasoning and the previous year's introductory coursework.
+
+Unit 1 — Sequence analysis
+Study generation, shifting, convolution, correlation. Explain how generation connects with correlation. Work through one example using shifting and state each assumption before calculating or implementing the solution. Compare two valid approaches to convolution and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of sequence analysis, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 2 — Spectral exercises
+Study DFT, FFT, resolution, leakage, windows. Explain how DFT connects with windows. Work through one example using FFT and state each assumption before calculating or implementing the solution. Compare two valid approaches to resolution and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of spectral exercises, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 3 — FIR design
+Study filter specifications, coefficients, impulse response. Explain how filter specifications connects with impulse response. Work through one example using coefficients and state each assumption before calculating or implementing the solution. Compare two valid approaches to impulse response and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of fir design, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 4 — IIR design
+Study prototype filters, transformations, stability checks. Explain how prototype filters connects with stability checks. Work through one example using transformations and state each assumption before calculating or implementing the solution. Compare two valid approaches to stability checks and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of iir design, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 5 — Implementation
+Study quantization, generated signals, output verification. Explain how quantization connects with output verification. Work through one example using generated signals and state each assumption before calculating or implementing the solution. Compare two valid approaches to output verification and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of implementation, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Learning outcomes and evaluation
+By the end of EC3151, a student should describe the five units, solve a representative problem from each, validate a result and communicate the method. This lab uses a Lab Internal assessment worth 30 marks and a Lab External assessment worth 70 marks. Prepare the record, working implementation or circuit, observed output and a short oral explanation. The exact dates, reporting times and seating come from the matching published exam and seating files.

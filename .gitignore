@@ -1,0 +1,40 @@
+.env
+.venv/
+handover_dummy_data/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+data/chroma_db/
+.pilot/
+frontend/node_modules/
+frontend/dist/
+frontend/playwright-report/
+frontend/test-results/
+
+
+# Demo credentials are intentionally tracked for handover
+# credentials/
+
+# Local stores, caches and backups
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.joblib
+*.log
+*.bak
+data/indices/
+data/embedding_cache/
+graphify-out/
+.playwright-cli/
+output/playwright/
+
+scrap/
+docs/
+
+

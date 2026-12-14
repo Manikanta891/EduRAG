@@ -1,0 +1,31 @@
+﻿Class_Cohort,Department,Year,Day,Time_Slot,Course_Code,Course_Title,Faculty_Incharge,Classroom
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Monday,09:00 AM - 09:50 AM,EC3101,Digital Signal Processing,FAC-SRKR-ECE-01,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Monday,09:50 AM - 10:40 AM,EC3102,Digital Communications,FAC-SRKR-ECE-02,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Monday,10:55 AM - 11:45 AM,EC3103,Microprocessors and Interfacing,FAC-SRKR-ECE-03,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Monday,11:45 AM - 12:35 PM,EC3104,Control Systems,FAC-SRKR-ECE-04,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Monday,01:30 PM - 02:20 PM,EC3151,Digital Signal Processing Lab,FAC-SRKR-ECE-07,ECE-LAB-01
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Monday,02:20 PM - 03:10 PM,EC3151,Digital Signal Processing Lab,FAC-SRKR-ECE-07,ECE-LAB-01
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Tuesday,09:00 AM - 09:50 AM,EC3105,Electromagnetic Waves,FAC-SRKR-ECE-05,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Tuesday,09:50 AM - 10:40 AM,EC3106,Linear Integrated Circuits,FAC-SRKR-ECE-06,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Tuesday,10:55 AM - 11:45 AM,EC3101,Digital Signal Processing,FAC-SRKR-ECE-01,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Tuesday,11:45 AM - 12:35 PM,EC3102,Digital Communications,FAC-SRKR-ECE-02,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Tuesday,01:30 PM - 02:20 PM,EC3152,Microprocessors Lab,FAC-SRKR-ECE-08,ECE-LAB-01
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Tuesday,02:20 PM - 03:10 PM,EC3152,Microprocessors Lab,FAC-SRKR-ECE-08,ECE-LAB-01
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Wednesday,09:00 AM - 09:50 AM,EC3103,Microprocessors and Interfacing,FAC-SRKR-ECE-03,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Wednesday,09:50 AM - 10:40 AM,EC3104,Control Systems,FAC-SRKR-ECE-04,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Wednesday,10:55 AM - 11:45 AM,EC3105,Electromagnetic Waves,FAC-SRKR-ECE-05,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Wednesday,11:45 AM - 12:35 PM,EC3106,Linear Integrated Circuits,FAC-SRKR-ECE-06,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Wednesday,01:30 PM - 02:20 PM,EC3153,Communication Systems Lab,FAC-SRKR-ECE-09,ECE-LAB-01
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Wednesday,02:20 PM - 03:10 PM,EC3153,Communication Systems Lab,FAC-SRKR-ECE-09,ECE-LAB-01
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Thursday,09:00 AM - 09:50 AM,EC3101,Digital Signal Processing,FAC-SRKR-ECE-01,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Thursday,09:50 AM - 10:40 AM,EC3102,Digital Communications,FAC-SRKR-ECE-02,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Thursday,10:55 AM - 11:45 AM,EC3103,Microprocessors and Interfacing,FAC-SRKR-ECE-03,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Thursday,11:45 AM - 12:35 PM,EC3104,Control Systems,FAC-SRKR-ECE-04,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Thursday,01:30 PM - 02:20 PM,EC3151,Digital Signal Processing Lab,FAC-SRKR-ECE-07,ECE-LAB-01
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Thursday,02:20 PM - 03:10 PM,EC3151,Digital Signal Processing Lab,FAC-SRKR-ECE-07,ECE-LAB-01
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Friday,09:00 AM - 09:50 AM,EC3105,Electromagnetic Waves,FAC-SRKR-ECE-05,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Friday,09:50 AM - 10:40 AM,EC3106,Linear Integrated Circuits,FAC-SRKR-ECE-06,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Friday,10:55 AM - 11:45 AM,EC3101,Digital Signal Processing,FAC-SRKR-ECE-01,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Friday,11:45 AM - 12:35 PM,EC3102,Digital Communications,FAC-SRKR-ECE-02,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Friday,01:30 PM - 02:20 PM,EC3103,Microprocessors and Interfacing,FAC-SRKR-ECE-03,ECE-201
+ECE_Year_3_Sem_5_Sec_A,ECE,3,Friday,02:20 PM - 03:10 PM,EC3104,Control Systems,FAC-SRKR-ECE-04,ECE-201

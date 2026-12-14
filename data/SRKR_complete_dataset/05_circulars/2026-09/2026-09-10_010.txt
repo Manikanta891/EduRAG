@@ -1,0 +1,19 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+Finance receipt matching
+
+Issued 2026-09-10
+Reference SRKREC/DEMO/2026/CIR-010
+Audience all CSE and ECE Semester 5 students
+
+Notice
+Bring the transaction reference and payment date for unmatched-receipt enquiries. Contact point MB-104. Complete the action by 2026-09-17.
+
+Action required
+Check the stated dates and the published records for your own group. Retain the reference number when asking a question about this circular. Where an examination or practical assessment is involved, match the course code, department, semester and examination name before relying on a hall or reporting time.
+
+Support
+Take questions to MB-105 between 10:00 AM and 04:00 PM on working days. Bring the roll number and this circular's reference. For a class-period question, quote the weekday and time slot and contact the faculty member named in the published timetable.
+
+Publication note
+This is a fictional test circular. A later notice can clarify its text. A room or session change takes effect in the student schedule after the corresponding structured revision is published by an administrator.

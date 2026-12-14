@@ -1,0 +1,23 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+Scholarship application support
+Department ALL | Semester All | Regulation General
+
+Purpose and audience
+This fictional procedure explains scholarship application support for the college test environment. It applies to both departments and both sections. Use the current dated circular when it announces a temporary operating window.
+
+Procedure
+1. Scholarship support is available at MB-103 from 02:00 PM to 04:00 PM on working days.
+
+2. Bring the roll number, current academic year, application identifier and documents requested by the relevant scheme.
+
+3. The help desk checks whether the application is complete and records any missing fields. It does not guarantee an award.
+
+4. Correct a name or bank-detail mismatch through the responsible issuing office before submitting the final application.
+
+5. Track the help-desk acknowledgement and return with it for a follow-up. Avoid leaving original certificates at the counter.
+
+6. The synthetic September support window is announced separately through a dated circular. Use the circular for its closing date.
+
+Follow-up
+When a request remains unresolved, take the acknowledgement number and the original supporting information to the same service desk. Ask the responsible coordinator to confirm the next action and expected date. The student should check any corrected academic information in their own profile or published schedule.

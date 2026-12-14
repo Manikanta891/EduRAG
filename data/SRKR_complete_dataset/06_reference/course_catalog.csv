@@ -1,0 +1,19 @@
+﻿Course_Code,Course_Title,Department,Semester,Regulation,Course_Type,Credits
+CS3101,Database Management Systems,CSE,5,R23,Theory,3
+CS3102,Operating Systems,CSE,5,R23,Theory,3
+CS3103,Computer Networks,CSE,5,R23,Theory,3
+CS3104,Software Engineering,CSE,5,R23,Theory,3
+CS3105,Design and Analysis of Algorithms,CSE,5,R23,Theory,3
+CS3106,Automata and Formal Languages,CSE,5,R23,Theory,3
+CS3151,Database Management Systems Lab,CSE,5,R23,Lab,2
+CS3152,Computer Networks Lab,CSE,5,R23,Lab,2
+CS3153,Software Engineering Lab,CSE,5,R23,Lab,2
+EC3101,Digital Signal Processing,ECE,5,R23,Theory,3
+EC3102,Digital Communications,ECE,5,R23,Theory,3
+EC3103,Microprocessors and Interfacing,ECE,5,R23,Theory,3
+EC3104,Control Systems,ECE,5,R23,Theory,3
+EC3105,Electromagnetic Waves,ECE,5,R23,Theory,3
+EC3106,Linear Integrated Circuits,ECE,5,R23,Theory,3
+EC3151,Digital Signal Processing Lab,ECE,5,R23,Lab,2
+EC3152,Microprocessors Lab,ECE,5,R23,Lab,2
+EC3153,Communication Systems Lab,ECE,5,R23,Lab,2

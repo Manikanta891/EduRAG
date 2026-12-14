@@ -1,0 +1,27 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+EC3152 Microprocessors Lab R23 syllabus
+Department ECE | Semester 5 | Regulation R23
+
+This practice course develops the ability to apply microprocessors lab to a small engineering problem. Students should explain their assumptions, choose a method, carry out the work and check the result. The course runs in Semester 5 under the synthetic R23 curriculum. The class timetable identifies the assigned faculty member and room for Sections A and B. Questions about a changed room should be answered from the current published timetable. The syllabus describes learning content across the whole teaching period.
+
+Prerequisites
+Basic engineering mathematics, logical reasoning and the previous year's introductory coursework.
+
+Unit 1 — Assembly basics
+Study data movement, arithmetic, flags, debugging. Explain how data movement connects with debugging. Work through one example using arithmetic and state each assumption before calculating or implementing the solution. Compare two valid approaches to flags and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of assembly basics, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 2 — Memory exercises
+Study array operations, searching, sorting, stack. Explain how array operations connects with stack. Work through one example using searching and state each assumption before calculating or implementing the solution. Compare two valid approaches to sorting and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of memory exercises, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 3 — Interrupts
+Study service routines, timers, event measurement. Explain how service routines connects with event measurement. Work through one example using timers and state each assumption before calculating or implementing the solution. Compare two valid approaches to event measurement and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of interrupts, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 4 — Interfaces
+Study keyboard, display, motor control, ADC acquisition. Explain how keyboard connects with ADC acquisition. Work through one example using display and state each assumption before calculating or implementing the solution. Compare two valid approaches to motor control and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of interfaces, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 5 — Integration
+Study serial exchange, timing diagrams, final demonstration. Explain how serial exchange connects with final demonstration. Work through one example using timing diagrams and state each assumption before calculating or implementing the solution. Compare two valid approaches to final demonstration and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of integration, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Learning outcomes and evaluation
+By the end of EC3152, a student should describe the five units, solve a representative problem from each, validate a result and communicate the method. This lab uses a Lab Internal assessment worth 30 marks and a Lab External assessment worth 70 marks. Prepare the record, working implementation or circuit, observed output and a short oral explanation. The exact dates, reporting times and seating come from the matching published exam and seating files.

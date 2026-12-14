@@ -1,0 +1,24 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+EC3106 Linear Integrated Circuits practice and preparation
+Department ECE | Semester 5 | Regulation R23
+
+Use these exercises for guided practice. They accompany the course syllabus and contain no student marks.
+
+Practice task 1 — Amplifiers
+Prepare an example that demonstrates operational amplifier models, feedback and input offsets. Write the input conditions and expected output before using input offsets. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of operational amplifier models. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 2 — Linear applications
+Prepare an example that demonstrates summing, integration and differentiation. Write the input conditions and expected output before using instrumentation. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of summing. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 3 — Filters
+Prepare an example that demonstrates active low pass, high pass and band pass. Write the input conditions and expected output before using design tolerances. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of active low pass. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 4 — Nonlinear circuits
+Prepare an example that demonstrates comparators, oscillators and timers. Write the input conditions and expected output before using waveform generation. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of comparators. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 5 — Conversion
+Prepare an example that demonstrates ADC, DAC and voltage references. Write the input conditions and expected output before using measurement errors. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of ADC. Submit a concise conclusion identifying the evidence that supports the result.
+
+Submission
+Submit one report containing the task, inputs, results, limitations and your own explanation. Bring unresolved questions to the faculty consultation period listed in the directory.

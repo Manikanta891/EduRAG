@@ -1,0 +1,23 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+Library borrowing and renewals
+Department ALL | Semester All | Regulation General
+
+Purpose and audience
+This fictional procedure explains library borrowing and renewals for the college test environment. It applies to both departments and both sections. Use the current dated circular when it announces a temporary operating window.
+
+Procedure
+1. The lending desk opens Monday through Friday from 09:00 AM to 05:00 PM in MB-101.
+
+2. A Semester 5 student may borrow three circulating books for 14 calendar days. Reference copies stay inside the reading room.
+
+3. One renewal of 14 days is available when no reservation exists. Request renewal before the return date using your roll number.
+
+4. Return a damaged or missing item report to the lending desk with the accession number. The librarian records a review before setting a replacement cost.
+
+5. Reserve textbooks by course code. A held item must be collected within two working days of the desk notification.
+
+6. The electronic resources help desk handles access problems from 02:00 PM to 04:00 PM. Keep your password private when requesting support.
+
+Follow-up
+When a request remains unresolved, take the acknowledgement number and the original supporting information to the same service desk. Ask the responsible coordinator to confirm the next action and expected date. The student should check any corrected academic information in their own profile or published schedule.

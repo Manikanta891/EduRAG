@@ -1,0 +1,27 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+EC3153 Communication Systems Lab R23 syllabus
+Department ECE | Semester 5 | Regulation R23
+
+This practice course develops the ability to apply communication systems lab to a small engineering problem. Students should explain their assumptions, choose a method, carry out the work and check the result. The course runs in Semester 5 under the synthetic R23 curriculum. The class timetable identifies the assigned faculty member and room for Sections A and B. Questions about a changed room should be answered from the current published timetable. The syllabus describes learning content across the whole teaching period.
+
+Prerequisites
+Basic engineering mathematics, logical reasoning and the previous year's introductory coursework.
+
+Unit 1 — Signal generation
+Study waveforms, sample rate, measurement setup. Explain how waveforms connects with measurement setup. Work through one example using sample rate and state each assumption before calculating or implementing the solution. Compare two valid approaches to measurement setup and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of signal generation, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 2 — Modulation
+Study ASK, FSK, PSK generation and observation. Explain how ASK connects with PSK generation and observation. Work through one example using FSK and state each assumption before calculating or implementing the solution. Compare two valid approaches to PSK generation and observation and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of modulation, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 3 — Detection
+Study receiver output, synchronization, decision errors. Explain how receiver output connects with decision errors. Work through one example using synchronization and state each assumption before calculating or implementing the solution. Compare two valid approaches to decision errors and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of detection, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 4 — Noise experiments
+Study controlled noise, bit errors, performance plots. Explain how controlled noise connects with performance plots. Work through one example using bit errors and state each assumption before calculating or implementing the solution. Compare two valid approaches to performance plots and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of noise experiments, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 5 — Coding
+Study parity, error injection, correction, final report. Explain how parity connects with final report. Work through one example using error injection and state each assumption before calculating or implementing the solution. Compare two valid approaches to correction and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of coding, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Learning outcomes and evaluation
+By the end of EC3153, a student should describe the five units, solve a representative problem from each, validate a result and communicate the method. This lab uses a Lab Internal assessment worth 30 marks and a Lab External assessment worth 70 marks. Prepare the record, working implementation or circuit, observed output and a short oral explanation. The exact dates, reporting times and seating come from the matching published exam and seating files.

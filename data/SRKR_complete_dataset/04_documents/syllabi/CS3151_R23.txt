@@ -1,0 +1,27 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+CS3151 Database Management Systems Lab R23 syllabus
+Department CSE | Semester 5 | Regulation R23
+
+This practice course develops the ability to apply database management systems lab to a small engineering problem. Students should explain their assumptions, choose a method, carry out the work and check the result. The course runs in Semester 5 under the synthetic R23 curriculum. The class timetable identifies the assigned faculty member and room for Sections A and B. Questions about a changed room should be answered from the current published timetable. The syllabus describes learning content across the whole teaching period.
+
+Prerequisites
+Basic engineering mathematics, logical reasoning and the previous year's introductory coursework.
+
+Unit 1 — Schema creation
+Study CREATE TABLE, primary keys, foreign keys, constraints, test inserts. Explain how CREATE TABLE connects with test inserts. Work through one example using primary keys and state each assumption before calculating or implementing the solution. Compare two valid approaches to foreign keys and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of schema creation, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 2 — Query exercises
+Study joins, grouping, subqueries, views, result validation. Explain how joins connects with result validation. Work through one example using grouping and state each assumption before calculating or implementing the solution. Compare two valid approaches to subqueries and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of query exercises, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 3 — Programming
+Study functions, triggers, procedures, invalid input handling. Explain how functions connects with invalid input handling. Work through one example using triggers and state each assumption before calculating or implementing the solution. Compare two valid approaches to procedures and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of programming, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 4 — Transactions
+Study commit, rollback, savepoints, concurrent session observations. Explain how commit connects with concurrent session observations. Work through one example using rollback and state each assumption before calculating or implementing the solution. Compare two valid approaches to savepoints and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of transactions, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 5 — Performance
+Study EXPLAIN plans, indexes, test data, before and after measurements. Explain how EXPLAIN plans connects with before and after measurements. Work through one example using indexes and state each assumption before calculating or implementing the solution. Compare two valid approaches to test data and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of performance, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Learning outcomes and evaluation
+By the end of CS3151, a student should describe the five units, solve a representative problem from each, validate a result and communicate the method. This lab uses a Lab Internal assessment worth 30 marks and a Lab External assessment worth 70 marks. Prepare the record, working implementation or circuit, observed output and a short oral explanation. The exact dates, reporting times and seating come from the matching published exam and seating files.

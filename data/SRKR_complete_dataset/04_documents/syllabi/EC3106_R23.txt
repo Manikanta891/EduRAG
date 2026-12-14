@@ -1,0 +1,27 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+EC3106 Linear Integrated Circuits R23 syllabus
+Department ECE | Semester 5 | Regulation R23
+
+This practice course develops the ability to apply linear integrated circuits to a small engineering problem. Students should explain their assumptions, choose a method, carry out the work and check the result. The course runs in Semester 5 under the synthetic R23 curriculum. The class timetable identifies the assigned faculty member and room for Sections A and B. Questions about a changed room should be answered from the current published timetable. The syllabus describes learning content across the whole teaching period.
+
+Prerequisites
+Basic engineering mathematics, logical reasoning and the previous year's introductory coursework.
+
+Unit 1 — Amplifiers
+Study operational amplifier models, feedback, input offsets. Explain how operational amplifier models connects with input offsets. Work through one example using feedback and state each assumption before calculating or implementing the solution. Compare two valid approaches to input offsets and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of amplifiers, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 2 — Linear applications
+Study summing, integration, differentiation, instrumentation. Explain how summing connects with instrumentation. Work through one example using integration and state each assumption before calculating or implementing the solution. Compare two valid approaches to differentiation and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of linear applications, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 3 — Filters
+Study active low pass, high pass, band pass, design tolerances. Explain how active low pass connects with design tolerances. Work through one example using high pass and state each assumption before calculating or implementing the solution. Compare two valid approaches to band pass and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of filters, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 4 — Nonlinear circuits
+Study comparators, oscillators, timers, waveform generation. Explain how comparators connects with waveform generation. Work through one example using oscillators and state each assumption before calculating or implementing the solution. Compare two valid approaches to timers and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of nonlinear circuits, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 5 — Conversion
+Study ADC, DAC, voltage references, measurement errors. Explain how ADC connects with measurement errors. Work through one example using DAC and state each assumption before calculating or implementing the solution. Compare two valid approaches to voltage references and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of conversion, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Learning outcomes and evaluation
+By the end of EC3106, a student should describe the five units, solve a representative problem from each, validate a result and communicate the method. Theory uses Mid 1 and Mid 2 practice assessments worth 30 marks each and a Semester Exam paper worth 70 marks. These are individual test-paper maxima. This synthetic pack does not define a real SRKR weighting formula. The exact dates, reporting times and seating come from the matching published exam and seating files.

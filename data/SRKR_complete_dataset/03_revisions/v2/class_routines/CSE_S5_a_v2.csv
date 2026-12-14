@@ -1,0 +1,31 @@
+﻿Class_Cohort,Department,Year,Day,Time_Slot,Course_Code,Course_Title,Faculty_Incharge,Classroom
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Monday,09:00 AM - 09:50 AM,CS3101,Database Management Systems,FAC-SRKR-CSE-01,GCC-201
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Monday,09:50 AM - 10:40 AM,CS3102,Operating Systems,FAC-SRKR-CSE-02,GCC-201
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Monday,10:55 AM - 11:45 AM,CS3103,Computer Networks,FAC-SRKR-CSE-03,GCC-201
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Monday,11:45 AM - 12:35 PM,CS3104,Software Engineering,FAC-SRKR-CSE-04,GCC-201
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Monday,01:30 PM - 02:20 PM,CS3151,Database Management Systems Lab,FAC-SRKR-CSE-07,GCC-LAB-01
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Monday,02:20 PM - 03:10 PM,CS3151,Database Management Systems Lab,FAC-SRKR-CSE-07,GCC-LAB-01
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Tuesday,09:00 AM - 09:50 AM,CS3105,Design and Analysis of Algorithms,FAC-SRKR-CSE-05,GCC-401
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Tuesday,09:50 AM - 10:40 AM,CS3106,Automata and Formal Languages,FAC-SRKR-CSE-06,GCC-201
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Tuesday,10:55 AM - 11:45 AM,CS3101,Database Management Systems,FAC-SRKR-CSE-01,GCC-201
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Tuesday,11:45 AM - 12:35 PM,CS3102,Operating Systems,FAC-SRKR-CSE-02,GCC-201
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Tuesday,01:30 PM - 02:20 PM,CS3152,Computer Networks Lab,FAC-SRKR-CSE-08,GCC-LAB-01
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Tuesday,02:20 PM - 03:10 PM,CS3152,Computer Networks Lab,FAC-SRKR-CSE-08,GCC-LAB-01
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Wednesday,09:00 AM - 09:50 AM,CS3103,Computer Networks,FAC-SRKR-CSE-03,GCC-201
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Wednesday,09:50 AM - 10:40 AM,CS3104,Software Engineering,FAC-SRKR-CSE-04,GCC-201
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Wednesday,10:55 AM - 11:45 AM,CS3105,Design and Analysis of Algorithms,FAC-SRKR-CSE-05,GCC-201
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Wednesday,11:45 AM - 12:35 PM,CS3106,Automata and Formal Languages,FAC-SRKR-CSE-06,GCC-201
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Wednesday,01:30 PM - 02:20 PM,CS3153,Software Engineering Lab,FAC-SRKR-CSE-09,GCC-LAB-01
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Wednesday,02:20 PM - 03:10 PM,CS3153,Software Engineering Lab,FAC-SRKR-CSE-09,GCC-LAB-01
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Thursday,09:00 AM - 09:50 AM,CS3101,Database Management Systems,FAC-SRKR-CSE-01,GCC-201
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Thursday,09:50 AM - 10:40 AM,CS3102,Operating Systems,FAC-SRKR-CSE-02,GCC-201
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Thursday,10:55 AM - 11:45 AM,CS3103,Computer Networks,FAC-SRKR-CSE-03,GCC-201
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Thursday,11:45 AM - 12:35 PM,CS3104,Software Engineering,FAC-SRKR-CSE-04,GCC-201
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Thursday,01:30 PM - 02:20 PM,CS3151,Database Management Systems Lab,FAC-SRKR-CSE-07,GCC-LAB-01
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Thursday,02:20 PM - 03:10 PM,CS3151,Database Management Systems Lab,FAC-SRKR-CSE-07,GCC-LAB-01
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Friday,09:00 AM - 09:50 AM,CS3105,Design and Analysis of Algorithms,FAC-SRKR-CSE-05,GCC-201
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Friday,09:50 AM - 10:40 AM,CS3106,Automata and Formal Languages,FAC-SRKR-CSE-06,GCC-201
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Friday,10:55 AM - 11:45 AM,CS3101,Database Management Systems,FAC-SRKR-CSE-01,GCC-201
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Friday,11:45 AM - 12:35 PM,CS3102,Operating Systems,FAC-SRKR-CSE-02,GCC-201
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Friday,01:30 PM - 02:20 PM,CS3103,Computer Networks,FAC-SRKR-CSE-03,GCC-201
+CSE_Year_3_Sem_5_Sec_A,CSE,3,Friday,02:20 PM - 03:10 PM,CS3104,Software Engineering,FAC-SRKR-CSE-04,GCC-201

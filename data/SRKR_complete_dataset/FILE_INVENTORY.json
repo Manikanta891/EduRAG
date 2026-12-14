@@ -1,0 +1,812 @@
+[
+  {
+    "file": "01_directories/students.csv",
+    "purpose": "student_upload",
+    "rows": 120
+  },
+  {
+    "file": "01_directories/faculty.csv",
+    "purpose": "faculty_upload",
+    "rows": 24
+  },
+  {
+    "file": "06_reference/course_catalog.csv",
+    "purpose": "reference",
+    "rows": 18
+  },
+  {
+    "file": "06_reference/teaching_assignments.csv",
+    "purpose": "reference",
+    "rows": 36
+  },
+  {
+    "file": "06_reference/rooms.csv",
+    "purpose": "reference",
+    "rows": 20
+  },
+  {
+    "file": "06_reference/section_mentors.csv",
+    "purpose": "reference",
+    "rows": 4
+  },
+  {
+    "file": "02_baseline/v1/class_routines/CSE_S5_a_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 30
+  },
+  {
+    "file": "03_revisions/v2/class_routines/CSE_S5_a_v2.csv",
+    "purpose": "schedule_upload",
+    "rows": 30
+  },
+  {
+    "file": "03_revisions/v3/class_routines/CSE_S5_a_v3.csv",
+    "purpose": "schedule_upload",
+    "rows": 30
+  },
+  {
+    "file": "02_baseline/v1/class_routines/CSE_S5_b_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 30
+  },
+  {
+    "file": "03_revisions/v2/class_routines/CSE_S5_b_v2.csv",
+    "purpose": "schedule_upload",
+    "rows": 30
+  },
+  {
+    "file": "03_revisions/v3/class_routines/CSE_S5_b_v3.csv",
+    "purpose": "schedule_upload",
+    "rows": 30
+  },
+  {
+    "file": "02_baseline/v1/class_routines/ECE_S5_a_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 30
+  },
+  {
+    "file": "03_revisions/v2/class_routines/ECE_S5_a_v2.csv",
+    "purpose": "schedule_upload",
+    "rows": 30
+  },
+  {
+    "file": "03_revisions/v3/class_routines/ECE_S5_a_v3.csv",
+    "purpose": "schedule_upload",
+    "rows": 30
+  },
+  {
+    "file": "02_baseline/v1/class_routines/ECE_S5_b_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 30
+  },
+  {
+    "file": "03_revisions/v2/class_routines/ECE_S5_b_v2.csv",
+    "purpose": "schedule_upload",
+    "rows": 30
+  },
+  {
+    "file": "03_revisions/v3/class_routines/ECE_S5_b_v3.csv",
+    "purpose": "schedule_upload",
+    "rows": 30
+  },
+  {
+    "file": "02_baseline/v1/exam_schedules/CSE_S5_mid_1_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 6
+  },
+  {
+    "file": "02_baseline/v1/seating_arrangements/CSE_S5_mid_1_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 360
+  },
+  {
+    "file": "02_baseline/v1/exam_schedules/ECE_S5_mid_1_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 6
+  },
+  {
+    "file": "02_baseline/v1/seating_arrangements/ECE_S5_mid_1_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 360
+  },
+  {
+    "file": "02_baseline/v1/exam_schedules/CSE_S5_mid_2_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 6
+  },
+  {
+    "file": "02_baseline/v1/seating_arrangements/CSE_S5_mid_2_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 360
+  },
+  {
+    "file": "02_baseline/v1/exam_schedules/ECE_S5_mid_2_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 6
+  },
+  {
+    "file": "02_baseline/v1/seating_arrangements/ECE_S5_mid_2_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 360
+  },
+  {
+    "file": "02_baseline/v1/exam_schedules/CSE_S5_lab_internal_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 3
+  },
+  {
+    "file": "02_baseline/v1/seating_arrangements/CSE_S5_lab_internal_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 180
+  },
+  {
+    "file": "02_baseline/v1/exam_schedules/ECE_S5_lab_internal_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 3
+  },
+  {
+    "file": "02_baseline/v1/seating_arrangements/ECE_S5_lab_internal_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 180
+  },
+  {
+    "file": "02_baseline/v1/exam_schedules/CSE_S5_lab_external_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 3
+  },
+  {
+    "file": "02_baseline/v1/seating_arrangements/CSE_S5_lab_external_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 180
+  },
+  {
+    "file": "02_baseline/v1/exam_schedules/ECE_S5_lab_external_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 3
+  },
+  {
+    "file": "02_baseline/v1/seating_arrangements/ECE_S5_lab_external_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 180
+  },
+  {
+    "file": "02_baseline/v1/exam_schedules/CSE_S5_semester_exam_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 6
+  },
+  {
+    "file": "02_baseline/v1/seating_arrangements/CSE_S5_semester_exam_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 360
+  },
+  {
+    "file": "03_revisions/v2/exam_schedules/CSE_S5_semester_exam_v2.csv",
+    "purpose": "schedule_upload",
+    "rows": 6
+  },
+  {
+    "file": "03_revisions/v2/seating_arrangements/CSE_S5_semester_exam_v2.csv",
+    "purpose": "schedule_upload",
+    "rows": 360
+  },
+  {
+    "file": "03_revisions/v3/exam_schedules/CSE_S5_semester_exam_v3.csv",
+    "purpose": "schedule_upload",
+    "rows": 6
+  },
+  {
+    "file": "03_revisions/v3/seating_arrangements/CSE_S5_semester_exam_v3.csv",
+    "purpose": "schedule_upload",
+    "rows": 360
+  },
+  {
+    "file": "02_baseline/v1/exam_schedules/ECE_S5_semester_exam_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 6
+  },
+  {
+    "file": "02_baseline/v1/seating_arrangements/ECE_S5_semester_exam_v1.csv",
+    "purpose": "schedule_upload",
+    "rows": 360
+  },
+  {
+    "file": "03_revisions/v2/exam_schedules/ECE_S5_semester_exam_v2.csv",
+    "purpose": "schedule_upload",
+    "rows": 6
+  },
+  {
+    "file": "03_revisions/v2/seating_arrangements/ECE_S5_semester_exam_v2.csv",
+    "purpose": "schedule_upload",
+    "rows": 360
+  },
+  {
+    "file": "03_revisions/v3/exam_schedules/ECE_S5_semester_exam_v3.csv",
+    "purpose": "schedule_upload",
+    "rows": 6
+  },
+  {
+    "file": "03_revisions/v3/seating_arrangements/ECE_S5_semester_exam_v3.csv",
+    "purpose": "schedule_upload",
+    "rows": 360
+  },
+  {
+    "file": "04_documents/syllabi/CS3101_R23.txt",
+    "purpose": "document_upload",
+    "words": 688
+  },
+  {
+    "file": "04_documents/practice/CS3101_practice.txt",
+    "purpose": "document_upload",
+    "words": 519
+  },
+  {
+    "file": "04_documents/syllabi/CS3102_R23.txt",
+    "purpose": "document_upload",
+    "words": 681
+  },
+  {
+    "file": "04_documents/practice/CS3102_practice.txt",
+    "purpose": "document_upload",
+    "words": 516
+  },
+  {
+    "file": "04_documents/syllabi/CS3103_R23.txt",
+    "purpose": "document_upload",
+    "words": 681
+  },
+  {
+    "file": "04_documents/practice/CS3103_practice.txt",
+    "purpose": "document_upload",
+    "words": 514
+  },
+  {
+    "file": "04_documents/syllabi/CS3104_R23.txt",
+    "purpose": "document_upload",
+    "words": 682
+  },
+  {
+    "file": "04_documents/practice/CS3104_practice.txt",
+    "purpose": "document_upload",
+    "words": 520
+  },
+  {
+    "file": "04_documents/syllabi/CS3105_R23.txt",
+    "purpose": "document_upload",
+    "words": 695
+  },
+  {
+    "file": "04_documents/practice/CS3105_practice.txt",
+    "purpose": "document_upload",
+    "words": 528
+  },
+  {
+    "file": "04_documents/syllabi/CS3106_R23.txt",
+    "purpose": "document_upload",
+    "words": 679
+  },
+  {
+    "file": "04_documents/practice/CS3106_practice.txt",
+    "purpose": "document_upload",
+    "words": 519
+  },
+  {
+    "file": "04_documents/syllabi/CS3151_R23.txt",
+    "purpose": "document_upload",
+    "words": 680
+  },
+  {
+    "file": "04_documents/practice/CS3151_practice.txt",
+    "purpose": "document_upload",
+    "words": 521
+  },
+  {
+    "file": "04_documents/syllabi/CS3152_R23.txt",
+    "purpose": "document_upload",
+    "words": 679
+  },
+  {
+    "file": "04_documents/practice/CS3152_practice.txt",
+    "purpose": "document_upload",
+    "words": 526
+  },
+  {
+    "file": "04_documents/syllabi/CS3153_R23.txt",
+    "purpose": "document_upload",
+    "words": 676
+  },
+  {
+    "file": "04_documents/practice/CS3153_practice.txt",
+    "purpose": "document_upload",
+    "words": 527
+  },
+  {
+    "file": "04_documents/syllabi/EC3101_R23.txt",
+    "purpose": "document_upload",
+    "words": 678
+  },
+  {
+    "file": "04_documents/practice/EC3101_practice.txt",
+    "purpose": "document_upload",
+    "words": 518
+  },
+  {
+    "file": "04_documents/syllabi/EC3102_R23.txt",
+    "purpose": "document_upload",
+    "words": 676
+  },
+  {
+    "file": "04_documents/practice/EC3102_practice.txt",
+    "purpose": "document_upload",
+    "words": 518
+  },
+  {
+    "file": "04_documents/syllabi/EC3103_R23.txt",
+    "purpose": "document_upload",
+    "words": 670
+  },
+  {
+    "file": "04_documents/practice/EC3103_practice.txt",
+    "purpose": "document_upload",
+    "words": 515
+  },
+  {
+    "file": "04_documents/syllabi/EC3104_R23.txt",
+    "purpose": "document_upload",
+    "words": 692
+  },
+  {
+    "file": "04_documents/practice/EC3104_practice.txt",
+    "purpose": "document_upload",
+    "words": 532
+  },
+  {
+    "file": "04_documents/syllabi/EC3105_R23.txt",
+    "purpose": "document_upload",
+    "words": 671
+  },
+  {
+    "file": "04_documents/practice/EC3105_practice.txt",
+    "purpose": "document_upload",
+    "words": 516
+  },
+  {
+    "file": "04_documents/syllabi/EC3106_R23.txt",
+    "purpose": "document_upload",
+    "words": 675
+  },
+  {
+    "file": "04_documents/practice/EC3106_practice.txt",
+    "purpose": "document_upload",
+    "words": 520
+  },
+  {
+    "file": "04_documents/syllabi/EC3151_R23.txt",
+    "purpose": "document_upload",
+    "words": 667
+  },
+  {
+    "file": "04_documents/practice/EC3151_practice.txt",
+    "purpose": "document_upload",
+    "words": 518
+  },
+  {
+    "file": "04_documents/syllabi/EC3152_R23.txt",
+    "purpose": "document_upload",
+    "words": 664
+  },
+  {
+    "file": "04_documents/practice/EC3152_practice.txt",
+    "purpose": "document_upload",
+    "words": 518
+  },
+  {
+    "file": "04_documents/syllabi/EC3153_R23.txt",
+    "purpose": "document_upload",
+    "words": 674
+  },
+  {
+    "file": "04_documents/practice/EC3153_practice.txt",
+    "purpose": "document_upload",
+    "words": 524
+  },
+  {
+    "file": "04_documents/policies/01_ALL.txt",
+    "purpose": "document_upload",
+    "words": 238
+  },
+  {
+    "file": "04_documents/policies/02_ALL.txt",
+    "purpose": "document_upload",
+    "words": 246
+  },
+  {
+    "file": "04_documents/policies/03_ALL.txt",
+    "purpose": "document_upload",
+    "words": 223
+  },
+  {
+    "file": "04_documents/policies/04_ALL.txt",
+    "purpose": "document_upload",
+    "words": 219
+  },
+  {
+    "file": "04_documents/policies/05_ALL.txt",
+    "purpose": "document_upload",
+    "words": 214
+  },
+  {
+    "file": "04_documents/policies/06_ALL.txt",
+    "purpose": "document_upload",
+    "words": 228
+  },
+  {
+    "file": "04_documents/policies/07_ALL.txt",
+    "purpose": "document_upload",
+    "words": 222
+  },
+  {
+    "file": "04_documents/policies/08_ALL.txt",
+    "purpose": "document_upload",
+    "words": 213
+  },
+  {
+    "file": "04_documents/policies/09_CSE.txt",
+    "purpose": "document_upload",
+    "words": 209
+  },
+  {
+    "file": "04_documents/policies/10_ECE.txt",
+    "purpose": "document_upload",
+    "words": 206
+  },
+  {
+    "file": "04_documents/policies/11_CSE.txt",
+    "purpose": "document_upload",
+    "words": 209
+  },
+  {
+    "file": "04_documents/policies/12_ECE.txt",
+    "purpose": "document_upload",
+    "words": 198
+  },
+  {
+    "file": "04_documents/directories/CSE_services.txt",
+    "purpose": "document_upload",
+    "words": 202
+  },
+  {
+    "file": "04_documents/directories/ECE_services.txt",
+    "purpose": "document_upload",
+    "words": 202
+  },
+  {
+    "file": "05_circulars/2026-09/2026-09-01_001.txt",
+    "purpose": "notice_upload",
+    "words": 195
+  },
+  {
+    "file": "05_circulars/2026-09/2026-09-02_002.txt",
+    "purpose": "notice_upload",
+    "words": 182
+  },
+  {
+    "file": "05_circulars/2026-09/2026-09-03_003.txt",
+    "purpose": "notice_upload",
+    "words": 174
+  },
+  {
+    "file": "05_circulars/2026-09/2026-09-04_004.txt",
+    "purpose": "notice_upload",
+    "words": 177
+  },
+  {
+    "file": "05_circulars/2026-09/2026-09-05_005.txt",
+    "purpose": "notice_upload",
+    "words": 176
+  },
+  {
+    "file": "05_circulars/2026-09/2026-09-06_006.txt",
+    "purpose": "notice_upload",
+    "words": 177
+  },
+  {
+    "file": "05_circulars/2026-09/2026-09-07_007.txt",
+    "purpose": "notice_upload",
+    "words": 183
+  },
+  {
+    "file": "05_circulars/2026-09/2026-09-08_008.txt",
+    "purpose": "notice_upload",
+    "words": 183
+  },
+  {
+    "file": "05_circulars/2026-09/2026-09-09_009.txt",
+    "purpose": "notice_upload",
+    "words": 174
+  },
+  {
+    "file": "05_circulars/2026-09/2026-09-10_010.txt",
+    "purpose": "notice_upload",
+    "words": 177
+  },
+  {
+    "file": "05_circulars/2026-09/2026-09-11_011.txt",
+    "purpose": "notice_upload",
+    "words": 174
+  },
+  {
+    "file": "05_circulars/2026-09/2026-09-12_012.txt",
+    "purpose": "notice_upload",
+    "words": 176
+  },
+  {
+    "file": "05_circulars/2026-09/2026-09-14_013.txt",
+    "purpose": "notice_upload",
+    "words": 179
+  },
+  {
+    "file": "05_circulars/2026-09/2026-09-15_014.txt",
+    "purpose": "notice_upload",
+    "words": 179
+  },
+  {
+    "file": "05_circulars/2026-09/2026-09-16_015.txt",
+    "purpose": "notice_upload",
+    "words": 176
+  },
+  {
+    "file": "05_circulars/2026-09/2026-09-17_016.txt",
+    "purpose": "notice_upload",
+    "words": 182
+  },
+  {
+    "file": "05_circulars/2026-09/2026-09-18_017.txt",
+    "purpose": "notice_upload",
+    "words": 173
+  },
+  {
+    "file": "05_circulars/2026-09/2026-09-21_018.txt",
+    "purpose": "notice_upload",
+    "words": 173
+  },
+  {
+    "file": "05_circulars/2026-09/2026-09-24_019.txt",
+    "purpose": "notice_upload",
+    "words": 182
+  },
+  {
+    "file": "05_circulars/2026-09/2026-09-28_020.txt",
+    "purpose": "notice_upload",
+    "words": 182
+  },
+  {
+    "file": "05_circulars/2026-10/2026-10-01_021.txt",
+    "purpose": "notice_upload",
+    "words": 182
+  },
+  {
+    "file": "05_circulars/2026-10/2026-10-02_022.txt",
+    "purpose": "notice_upload",
+    "words": 182
+  },
+  {
+    "file": "05_circulars/2026-10/2026-10-03_023.txt",
+    "purpose": "notice_upload",
+    "words": 182
+  },
+  {
+    "file": "05_circulars/2026-10/2026-10-04_024.txt",
+    "purpose": "notice_upload",
+    "words": 182
+  },
+  {
+    "file": "05_circulars/2026-10/2026-10-05_025.txt",
+    "purpose": "notice_upload",
+    "words": 181
+  },
+  {
+    "file": "05_circulars/2026-10/2026-10-07_026.txt",
+    "purpose": "notice_upload",
+    "words": 178
+  },
+  {
+    "file": "05_circulars/2026-10/2026-10-09_027.txt",
+    "purpose": "notice_upload",
+    "words": 182
+  },
+  {
+    "file": "05_circulars/2026-10/2026-10-10_028.txt",
+    "purpose": "notice_upload",
+    "words": 182
+  },
+  {
+    "file": "05_circulars/2026-10/2026-10-12_029.txt",
+    "purpose": "notice_upload",
+    "words": 194
+  },
+  {
+    "file": "05_circulars/2026-10/2026-10-13_030.txt",
+    "purpose": "notice_upload",
+    "words": 179
+  },
+  {
+    "file": "05_circulars/2026-10/2026-10-14_031.txt",
+    "purpose": "notice_upload",
+    "words": 176
+  },
+  {
+    "file": "05_circulars/2026-10/2026-10-15_032.txt",
+    "purpose": "notice_upload",
+    "words": 180
+  },
+  {
+    "file": "05_circulars/2026-10/2026-10-16_033.txt",
+    "purpose": "notice_upload",
+    "words": 173
+  },
+  {
+    "file": "05_circulars/2026-10/2026-10-19_034.txt",
+    "purpose": "notice_upload",
+    "words": 171
+  },
+  {
+    "file": "05_circulars/2026-10/2026-10-20_035.txt",
+    "purpose": "notice_upload",
+    "words": 182
+  },
+  {
+    "file": "05_circulars/2026-10/2026-10-21_036.txt",
+    "purpose": "notice_upload",
+    "words": 185
+  },
+  {
+    "file": "05_circulars/2026-10/2026-10-22_037.txt",
+    "purpose": "notice_upload",
+    "words": 184
+  },
+  {
+    "file": "05_circulars/2026-10/2026-10-23_038.txt",
+    "purpose": "notice_upload",
+    "words": 186
+  },
+  {
+    "file": "05_circulars/2026-10/2026-10-25_039.txt",
+    "purpose": "notice_upload",
+    "words": 186
+  },
+  {
+    "file": "05_circulars/2026-10/2026-10-30_040.txt",
+    "purpose": "notice_upload",
+    "words": 197
+  },
+  {
+    "file": "05_circulars/2026-11/2026-11-01_041.txt",
+    "purpose": "notice_upload",
+    "words": 195
+  },
+  {
+    "file": "05_circulars/2026-11/2026-11-02_042.txt",
+    "purpose": "notice_upload",
+    "words": 196
+  },
+  {
+    "file": "05_circulars/2026-11/2026-11-03_043.txt",
+    "purpose": "notice_upload",
+    "words": 182
+  },
+  {
+    "file": "05_circulars/2026-11/2026-11-04_044.txt",
+    "purpose": "notice_upload",
+    "words": 182
+  },
+  {
+    "file": "05_circulars/2026-11/2026-11-05_045.txt",
+    "purpose": "notice_upload",
+    "words": 182
+  },
+  {
+    "file": "05_circulars/2026-11/2026-11-06_046.txt",
+    "purpose": "notice_upload",
+    "words": 183
+  },
+  {
+    "file": "05_circulars/2026-11/2026-11-07_047.txt",
+    "purpose": "notice_upload",
+    "words": 180
+  },
+  {
+    "file": "05_circulars/2026-11/2026-11-08_048.txt",
+    "purpose": "notice_upload",
+    "words": 180
+  },
+  {
+    "file": "05_circulars/2026-11/2026-11-09_049.txt",
+    "purpose": "notice_upload",
+    "words": 181
+  },
+  {
+    "file": "05_circulars/2026-11/2026-11-10_050.txt",
+    "purpose": "notice_upload",
+    "words": 178
+  },
+  {
+    "file": "05_circulars/2026-11/2026-11-11_051.txt",
+    "purpose": "notice_upload",
+    "words": 208
+  },
+  {
+    "file": "05_circulars/2026-11/2026-11-12_052.txt",
+    "purpose": "notice_upload",
+    "words": 193
+  },
+  {
+    "file": "05_circulars/2026-11/2026-11-13_053.txt",
+    "purpose": "notice_upload",
+    "words": 197
+  },
+  {
+    "file": "05_circulars/2026-11/2026-11-14_054.txt",
+    "purpose": "notice_upload",
+    "words": 183
+  },
+  {
+    "file": "05_circulars/2026-11/2026-11-16_055.txt",
+    "purpose": "notice_upload",
+    "words": 195
+  },
+  {
+    "file": "05_circulars/2026-11/2026-11-18_056.txt",
+    "purpose": "notice_upload",
+    "words": 196
+  },
+  {
+    "file": "05_circulars/2026-11/2026-11-20_057.txt",
+    "purpose": "notice_upload",
+    "words": 188
+  },
+  {
+    "file": "05_circulars/2026-11/2026-11-21_058.txt",
+    "purpose": "notice_upload",
+    "words": 191
+  },
+  {
+    "file": "05_circulars/2026-11/2026-11-25_059.txt",
+    "purpose": "notice_upload",
+    "words": 184
+  },
+  {
+    "file": "05_circulars/2026-11/2026-11-27_060.txt",
+    "purpose": "notice_upload",
+    "words": 184
+  },
+  {
+    "file": "05_circulars/UPLOAD_INDEX.csv",
+    "purpose": "reference",
+    "rows": 60
+  },
+  {
+    "file": "SCHEDULE_UPLOAD_INDEX.csv",
+    "purpose": "reference",
+    "rows": 40
+  },
+  {
+    "file": "04_documents/UPLOAD_INDEX.csv",
+    "purpose": "reference",
+    "rows": 50
+  },
+  {
+    "file": "COUNTS.json",
+    "purpose": "guide",
+    "words": 44
+  },
+  {
+    "file": "START_HERE.md",
+    "purpose": "guide",
+    "words": 610
+  },
+  {
+    "file": "TEST_QUESTIONS.csv",
+    "purpose": "test_questions",
+    "rows": 60
+  }
+]

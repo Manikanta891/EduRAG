@@ -1,0 +1,24 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+EC3103 Microprocessors and Interfacing practice and preparation
+Department ECE | Semester 5 | Regulation R23
+
+Use these exercises for guided practice. They accompany the course syllabus and contain no student marks.
+
+Practice task 1 — Architecture
+Prepare an example that demonstrates registers, buses and addressing modes. Write the input conditions and expected output before using instruction cycle. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of registers. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 2 — Assembly
+Prepare an example that demonstrates data transfer, arithmetic and branches. Write the input conditions and expected output before using stack. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of data transfer. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 3 — Memory
+Prepare an example that demonstrates address decoding, RAM and ROM. Write the input conditions and expected output before using memory maps. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of address decoding. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 4 — Peripherals
+Prepare an example that demonstrates timers, interrupts and keyboard interfaces. Write the input conditions and expected output before using display interfaces. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of timers. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 5 — Communication
+Prepare an example that demonstrates serial ports, handshaking and device drivers. Write the input conditions and expected output before using integration tests. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of serial ports. Submit a concise conclusion identifying the evidence that supports the result.
+
+Submission
+Submit one report containing the task, inputs, results, limitations and your own explanation. Bring unresolved questions to the faculty consultation period listed in the directory.

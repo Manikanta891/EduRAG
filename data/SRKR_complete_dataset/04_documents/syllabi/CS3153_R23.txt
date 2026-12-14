@@ -1,0 +1,27 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+CS3153 Software Engineering Lab R23 syllabus
+Department CSE | Semester 5 | Regulation R23
+
+This practice course develops the ability to apply software engineering lab to a small engineering problem. Students should explain their assumptions, choose a method, carry out the work and check the result. The course runs in Semester 5 under the synthetic R23 curriculum. The class timetable identifies the assigned faculty member and room for Sections A and B. Questions about a changed room should be answered from the current published timetable. The syllabus describes learning content across the whole teaching period.
+
+Prerequisites
+Basic engineering mathematics, logical reasoning and the previous year's introductory coursework.
+
+Unit 1 — Problem definition
+Study stakeholder notes, use cases, acceptance criteria. Explain how stakeholder notes connects with acceptance criteria. Work through one example using use cases and state each assumption before calculating or implementing the solution. Compare two valid approaches to acceptance criteria and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of problem definition, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 2 — Modeling
+Study class diagrams, activity diagrams, API contracts. Explain how class diagrams connects with API contracts. Work through one example using activity diagrams and state each assumption before calculating or implementing the solution. Compare two valid approaches to API contracts and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of modeling, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 3 — Implementation
+Study versioned changes, code review, build instructions. Explain how versioned changes connects with build instructions. Work through one example using code review and state each assumption before calculating or implementing the solution. Compare two valid approaches to build instructions and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of implementation, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 4 — Verification
+Study unit cases, integration cases, defect reproduction. Explain how unit cases connects with defect reproduction. Work through one example using integration cases and state each assumption before calculating or implementing the solution. Compare two valid approaches to defect reproduction and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of verification, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 5 — Delivery
+Study release checklist, demonstration, user guide, maintenance notes. Explain how release checklist connects with maintenance notes. Work through one example using demonstration and state each assumption before calculating or implementing the solution. Compare two valid approaches to user guide and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of delivery, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Learning outcomes and evaluation
+By the end of CS3153, a student should describe the five units, solve a representative problem from each, validate a result and communicate the method. This lab uses a Lab Internal assessment worth 30 marks and a Lab External assessment worth 70 marks. Prepare the record, working implementation or circuit, observed output and a short oral explanation. The exact dates, reporting times and seating come from the matching published exam and seating files.

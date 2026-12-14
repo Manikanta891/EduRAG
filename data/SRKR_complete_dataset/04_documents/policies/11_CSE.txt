@@ -1,0 +1,23 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+CSE project and mentoring procedure
+Department CSE | Semester All | Regulation General
+
+Purpose and audience
+This fictional procedure explains cse project and mentoring procedure for the college test environment. It applies to CSE Sections A and B. Use the current dated circular when it announces a temporary operating window.
+
+Procedure
+1. Section A's mentor is FAC-SRKR-CSE-01 and Section B's mentor is FAC-SRKR-CSE-02.
+
+2. Mentoring meetings take place on Friday at 03:30 PM after the final scheduled class period.
+
+3. Bring the project problem statement, current task list and a concise explanation of the issue blocking progress.
+
+4. A project review considers the requirements, implementation evidence and the student's explanation of results.
+
+5. Record agreed follow-up tasks and the next review date. Keep each task connected to a verifiable result.
+
+6. Consult the relevant course instructor when a project question depends on databases, networking or software verification.
+
+Follow-up
+When a request remains unresolved, take the acknowledgement number and the original supporting information to the same service desk. Ask the responsible coordinator to confirm the next action and expected date. The student should check any corrected academic information in their own profile or published schedule.

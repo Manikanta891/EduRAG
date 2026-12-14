@@ -1,0 +1,27 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+EC3102 Digital Communications R23 syllabus
+Department ECE | Semester 5 | Regulation R23
+
+This practice course develops the ability to apply digital communications to a small engineering problem. Students should explain their assumptions, choose a method, carry out the work and check the result. The course runs in Semester 5 under the synthetic R23 curriculum. The class timetable identifies the assigned faculty member and room for Sections A and B. Questions about a changed room should be answered from the current published timetable. The syllabus describes learning content across the whole teaching period.
+
+Prerequisites
+Basic engineering mathematics, logical reasoning and the previous year's introductory coursework.
+
+Unit 1 — Signal representation
+Study energy signals, power signals, correlation, orthogonal bases. Explain how energy signals connects with orthogonal bases. Work through one example using power signals and state each assumption before calculating or implementing the solution. Compare two valid approaches to correlation and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of signal representation, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 2 — Pulse coding
+Study sampling, quantization, PCM, differential PCM. Explain how sampling connects with differential PCM. Work through one example using quantization and state each assumption before calculating or implementing the solution. Compare two valid approaches to PCM and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of pulse coding, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 3 — Digital modulation
+Study ASK, FSK, PSK, QAM, constellation diagrams. Explain how ASK connects with constellation diagrams. Work through one example using FSK and state each assumption before calculating or implementing the solution. Compare two valid approaches to PSK and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of digital modulation, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 4 — Receivers
+Study matched filters, detection, synchronization, noise. Explain how matched filters connects with noise. Work through one example using detection and state each assumption before calculating or implementing the solution. Compare two valid approaches to synchronization and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of receivers, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 5 — Error control
+Study block codes, parity checks, Hamming distance, error performance. Explain how block codes connects with error performance. Work through one example using parity checks and state each assumption before calculating or implementing the solution. Compare two valid approaches to Hamming distance and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of error control, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Learning outcomes and evaluation
+By the end of EC3102, a student should describe the five units, solve a representative problem from each, validate a result and communicate the method. Theory uses Mid 1 and Mid 2 practice assessments worth 30 marks each and a Semester Exam paper worth 70 marks. These are individual test-paper maxima. This synthetic pack does not define a real SRKR weighting formula. The exact dates, reporting times and seating come from the matching published exam and seating files.

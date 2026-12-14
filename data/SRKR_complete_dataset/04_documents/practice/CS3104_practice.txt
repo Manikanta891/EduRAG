@@ -1,0 +1,24 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+CS3104 Software Engineering practice and preparation
+Department CSE | Semester 5 | Regulation R23
+
+Use these exercises for guided practice. They accompany the course syllabus and contain no student marks.
+
+Practice task 1 — Requirements
+Prepare an example that demonstrates stakeholders, use cases and functional requirements. Write the input conditions and expected output before using acceptance criteria. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of stakeholders. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 2 — Design
+Prepare an example that demonstrates modularity, cohesion and coupling. Write the input conditions and expected output before using UML diagrams. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of modularity. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 3 — Development
+Prepare an example that demonstrates iteration planning, version control and code review. Write the input conditions and expected output before using configuration management. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of iteration planning. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 4 — Testing
+Prepare an example that demonstrates unit tests, integration tests and boundary values. Write the input conditions and expected output before using defect reports. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of unit tests. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 5 — Maintenance
+Prepare an example that demonstrates change requests, regression testing and release notes. Write the input conditions and expected output before using project risks. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of change requests. Submit a concise conclusion identifying the evidence that supports the result.
+
+Submission
+Submit one report containing the task, inputs, results, limitations and your own explanation. Bring unresolved questions to the faculty consultation period listed in the directory.

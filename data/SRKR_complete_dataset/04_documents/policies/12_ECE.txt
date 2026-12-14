@@ -1,0 +1,23 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+ECE project and mentoring procedure
+Department ECE | Semester All | Regulation General
+
+Purpose and audience
+This fictional procedure explains ece project and mentoring procedure for the college test environment. It applies to ECE Sections A and B. Use the current dated circular when it announces a temporary operating window.
+
+Procedure
+1. Section A's mentor is FAC-SRKR-ECE-01 and Section B's mentor is FAC-SRKR-ECE-02.
+
+2. Mentoring meetings take place on Friday at 03:30 PM after the last class period.
+
+3. Bring the system block diagram, input assumptions and current observation or simulation results.
+
+4. The reviewer checks whether the measurement supports the claimed behavior and asks for a repeatable test.
+
+5. Record the instrument setup, model version and changes requested during the meeting.
+
+6. Consult the course instructor for questions involving DSP, microprocessors, communication or control design.
+
+Follow-up
+When a request remains unresolved, take the acknowledgement number and the original supporting information to the same service desk. Ask the responsible coordinator to confirm the next action and expected date. The student should check any corrected academic information in their own profile or published schedule.

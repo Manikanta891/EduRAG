@@ -1,0 +1,24 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+CS3103 Computer Networks practice and preparation
+Department CSE | Semester 5 | Regulation R23
+
+Use these exercises for guided practice. They accompany the course syllabus and contain no student marks.
+
+Practice task 1 — Network architecture
+Prepare an example that demonstrates OSI layers, TCP/IP and encapsulation. Write the input conditions and expected output before using network topologies. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of OSI layers. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 2 — Link layer
+Prepare an example that demonstrates framing, CRC and flow control. Write the input conditions and expected output before using MAC addressing. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of framing. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 3 — Network layer
+Prepare an example that demonstrates IPv4, CIDR and subnetting. Write the input conditions and expected output before using link state. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of IPv4. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 4 — Transport
+Prepare an example that demonstrates ports, sockets and TCP state. Write the input conditions and expected output before using UDP. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of ports. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 5 — Applications
+Prepare an example that demonstrates DNS, HTTP and email protocols. Write the input conditions and expected output before using basic network security. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of DNS. Submit a concise conclusion identifying the evidence that supports the result.
+
+Submission
+Submit one report containing the task, inputs, results, limitations and your own explanation. Bring unresolved questions to the faculty consultation period listed in the directory.

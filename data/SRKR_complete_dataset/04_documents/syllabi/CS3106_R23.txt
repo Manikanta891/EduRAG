@@ -1,0 +1,27 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+CS3106 Automata and Formal Languages R23 syllabus
+Department CSE | Semester 5 | Regulation R23
+
+This practice course develops the ability to apply automata and formal languages to a small engineering problem. Students should explain their assumptions, choose a method, carry out the work and check the result. The course runs in Semester 5 under the synthetic R23 curriculum. The class timetable identifies the assigned faculty member and room for Sections A and B. Questions about a changed room should be answered from the current published timetable. The syllabus describes learning content across the whole teaching period.
+
+Prerequisites
+Basic engineering mathematics, logical reasoning and the previous year's introductory coursework.
+
+Unit 1 — Finite automata
+Study DFA, NFA, epsilon closure, transition diagrams. Explain how DFA connects with transition diagrams. Work through one example using NFA and state each assumption before calculating or implementing the solution. Compare two valid approaches to epsilon closure and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of finite automata, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 2 — Regular languages
+Study regular expressions, equivalence, minimization, pumping lemma. Explain how regular expressions connects with pumping lemma. Work through one example using equivalence and state each assumption before calculating or implementing the solution. Compare two valid approaches to minimization and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of regular languages, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 3 — Context free grammars
+Study derivations, parse trees, ambiguity, normal forms. Explain how derivations connects with normal forms. Work through one example using parse trees and state each assumption before calculating or implementing the solution. Compare two valid approaches to ambiguity and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of context free grammars, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 4 — Pushdown automata
+Study stacks, acceptance, grammar conversion, language recognition. Explain how stacks connects with language recognition. Work through one example using acceptance and state each assumption before calculating or implementing the solution. Compare two valid approaches to grammar conversion and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of pushdown automata, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Unit 5 — Computability
+Study Turing machines, decidability, recognizers, reductions. Explain how Turing machines connects with reductions. Work through one example using decidability and state each assumption before calculating or implementing the solution. Compare two valid approaches to recognizers and record a case where each approach is appropriate. Check the result with a second method or a deliberately chosen boundary case. Assessment for this unit asks for a labeled example, a short explanation of computability, and a discussion of limitations. Keep the problem statement, working and final result together for review.
+
+Learning outcomes and evaluation
+By the end of CS3106, a student should describe the five units, solve a representative problem from each, validate a result and communicate the method. Theory uses Mid 1 and Mid 2 practice assessments worth 30 marks each and a Semester Exam paper worth 70 marks. These are individual test-paper maxima. This synthetic pack does not define a real SRKR weighting formula. The exact dates, reporting times and seating come from the matching published exam and seating files.

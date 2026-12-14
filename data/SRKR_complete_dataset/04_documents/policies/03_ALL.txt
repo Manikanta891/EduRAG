@@ -1,0 +1,23 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+Attendance and leave requests
+Department ALL | Semester All | Regulation General
+
+Purpose and audience
+This fictional procedure explains attendance and leave requests for the college test environment. It applies to both departments and both sections. Use the current dated circular when it announces a temporary operating window.
+
+Procedure
+1. Course attendance is recorded by the teaching faculty at the beginning of each class period.
+
+2. A student who expects an absence submits a leave request to the section mentor with the dates, affected courses and supporting explanation.
+
+3. For illness, submit supporting documents to the department office within three working days after returning.
+
+4. The mentor checks the requested dates and forwards the request to the department coordinator. A request can be returned for missing information.
+
+5. Approval of leave and academic attendance eligibility are separate decisions. Discuss unresolved attendance entries with the course faculty.
+
+6. The student should retain the acknowledged request number until the department closes the request.
+
+Follow-up
+When a request remains unresolved, take the acknowledgement number and the original supporting information to the same service desk. Ask the responsible coordinator to confirm the next action and expected date. The student should check any corrected academic information in their own profile or published schedule.

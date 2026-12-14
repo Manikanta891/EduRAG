@@ -1,0 +1,24 @@
+FICTIONAL SRKR TEST DATA. Created for EduRAG development. These schedules, people and rules are synthetic.
+
+EC3105 Electromagnetic Waves practice and preparation
+Department ECE | Semester 5 | Regulation R23
+
+Use these exercises for guided practice. They accompany the course syllabus and contain no student marks.
+
+Practice task 1 — Field fundamentals
+Prepare an example that demonstrates vector calculus, gradient and divergence. Write the input conditions and expected output before using curl. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of vector calculus. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 2 — Maxwell equations
+Prepare an example that demonstrates electric fields, magnetic fields and boundary conditions. Write the input conditions and expected output before using boundary conditions. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of electric fields. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 3 — Plane waves
+Prepare an example that demonstrates propagation, polarization and loss. Write the input conditions and expected output before using power flow. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of propagation. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 4 — Transmission lines
+Prepare an example that demonstrates impedance, reflections and standing waves. Write the input conditions and expected output before using matching. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of impedance. Submit a concise conclusion identifying the evidence that supports the result.
+
+Practice task 5 — Waveguides
+Prepare an example that demonstrates modes, cutoff frequency and propagation. Write the input conditions and expected output before using practical limitations. Show the intermediate steps so another student can reproduce the result. Include one normal case, one boundary case and one invalid input. Record the observed result for each case and explain a discrepancy before changing the method. During consultation, ask your instructor to review the reasoning behind your use of modes. Submit a concise conclusion identifying the evidence that supports the result.
+
+Submission
+Submit one report containing the task, inputs, results, limitations and your own explanation. Bring unresolved questions to the faculty consultation period listed in the directory.
